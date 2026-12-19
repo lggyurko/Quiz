@@ -239,6 +239,166 @@
   [
    "Scarface",
    "De Palma, 1983"
+  ],
+  [
+   "The Lion King",
+   "Disney, 1994"
+  ],
+  [
+   "Toy Story",
+   "Pixar, 1995"
+  ],
+  [
+   "Beauty and the Beast",
+   "Disney, 1991"
+  ],
+  [
+   "Star Wars",
+   "Lucas, 1977"
+  ],
+  [
+   "The Empire Strikes Back",
+   "Kershner, 1980"
+  ],
+  [
+   "Raiders of the Lost Ark",
+   "Spielberg, 1981"
+  ],
+  [
+   "Close Encounters of the Third Kind",
+   "Spielberg, 1977"
+  ],
+  [
+   "Dead Poets Society",
+   "Weir, 1989"
+  ],
+  [
+   "Pretty Woman",
+   "Marshall, 1990"
+  ],
+  [
+   "Gone with the Wind",
+   "Fleming, 1939"
+  ],
+  [
+   "The Great Escape",
+   "Sturges, 1963"
+  ],
+  [
+   "Easy Rider",
+   "Hopper, 1969"
+  ],
+  [
+   "Singin’ in the Rain",
+   "Kelly and Donen, 1952"
+  ],
+  [
+   "Planet of the Apes",
+   "Schaffner, 1968"
+  ],
+  [
+   "The Invisible Man",
+   "Whale, 1933"
+  ],
+  [
+   "Mean Girls",
+   "Waters, 2004"
+  ],
+  [
+   "Dirty Dancing",
+   "Ardolino, 1987"
+  ],
+  [
+   "The Sound of Music",
+   "Wise, 1965"
+  ],
+  [
+   "Some Like It Hot",
+   "Wilder, 1959"
+  ],
+  [
+   "Sunset Boulevard",
+   "Wilder, 1950"
+  ],
+  [
+   "Lawrence of Arabia",
+   "Lean, 1962"
+  ],
+  [
+   "The Bridge on the River Kwai",
+   "Lean, 1957"
+  ],
+  [
+   "A Clockwork Orange",
+   "Kubrick, 1971"
+  ],
+  [
+   "Full Metal Jacket",
+   "Kubrick, 1987"
+  ],
+  [
+   "Dr. Strangelove",
+   "Kubrick, 1964"
+  ],
+  [
+   "Seven Samurai",
+   "Kurosawa, 1954"
+  ],
+  [
+   "Rashomon",
+   "Kurosawa, 1950"
+  ],
+  [
+   "Spirited Away",
+   "Miyazaki, 2001"
+  ],
+  [
+   "Bicycle Thieves",
+   "De Sica, 1948"
+  ],
+  [
+   "La Dolce Vita",
+   "Fellini, 1960"
+  ],
+  [
+   "The Seventh Seal",
+   "Bergman, 1957"
+  ],
+  [
+   "Metropolis",
+   "Lang, 1927"
+  ],
+  [
+   "Modern Times",
+   "Chaplin, 1936"
+  ],
+  [
+   "It’s a Wonderful Life",
+   "Capra, 1946"
+  ],
+  [
+   "The Wizard of Oz",
+   "Fleming, 1939"
+  ],
+  [
+   "Ben-Hur",
+   "Wyler, 1959"
+  ],
+  [
+   "Groundhog Day",
+   "Ramis, 1993"
+  ],
+  [
+   "The Truman Show",
+   "Weir, 1998"
+  ],
+  [
+   "Unforgiven",
+   "Eastwood, 1992"
+  ],
+  [
+   "Eternal Sunshine of the Spotless Mind",
+   "Gondry, 2004"
   ]
  ],
  "books": [
@@ -481,6 +641,166 @@
   [
    "Lolita",
    "Nabokov"
+  ],
+  [
+   "Alice’s Adventures in Wonderland",
+   "Carroll"
+  ],
+  [
+   "Treasure Island",
+   "Stevenson"
+  ],
+  [
+   "Gulliver’s Travels",
+   "Swift"
+  ],
+  [
+   "Robinson Crusoe",
+   "Defoe"
+  ],
+  [
+   "A Tale of Two Cities",
+   "Dickens"
+  ],
+  [
+   "Hard Times",
+   "Dickens"
+  ],
+  [
+   "Bleak House",
+   "Dickens"
+  ],
+  [
+   "Vanity Fair",
+   "Thackeray"
+  ],
+  [
+   "Jude the Obscure",
+   "Hardy"
+  ],
+  [
+   "Far from the Madding Crowd",
+   "Hardy"
+  ],
+  [
+   "Silas Marner",
+   "Eliot"
+  ],
+  [
+   "Brideshead Revisited",
+   "Waugh"
+  ],
+  [
+   "A Passage to India",
+   "Forster"
+  ],
+  [
+   "Howards End",
+   "Forster"
+  ],
+  [
+   "The Remains of the Day",
+   "Ishiguro"
+  ],
+  [
+   "Never Let Me Go",
+   "Ishiguro"
+  ],
+  [
+   "Atonement",
+   "McEwan"
+  ],
+  [
+   "Midnight’s Children",
+   "Rushdie"
+  ],
+  [
+   "Things Fall Apart",
+   "Achebe"
+  ],
+  [
+   "The Road",
+   "McCarthy"
+  ],
+  [
+   "Invisible Man",
+   "Ellison"
+  ],
+  [
+   "Their Eyes Were Watching God",
+   "Hurston"
+  ],
+  [
+   "The Sound and the Fury",
+   "Faulkner"
+  ],
+  [
+   "The Scarlet Letter",
+   "Hawthorne"
+  ],
+  [
+   "The Adventures of Huckleberry Finn",
+   "Twain"
+  ],
+  [
+   "The Call of the Wild",
+   "London"
+  ],
+  [
+   "Dubliners",
+   "Joyce"
+  ],
+  [
+   "Doctor Zhivago",
+   "Pasternak"
+  ],
+  [
+   "The Idiot",
+   "Dostoevsky"
+  ],
+  [
+   "The Brothers Karamazov",
+   "Dostoevsky"
+  ],
+  [
+   "Fathers and Sons",
+   "Turgenev"
+  ],
+  [
+   "Dead Souls",
+   "Gogol"
+  ],
+  [
+   "Madame Bovary",
+   "Flaubert"
+  ],
+  [
+   "The Red and the Black",
+   "Stendhal"
+  ],
+  [
+   "The Plague",
+   "Camus"
+  ],
+  [
+   "Steppenwolf",
+   "Hesse"
+  ],
+  [
+   "The Magic Mountain",
+   "Mann"
+  ],
+  [
+   "Death in Venice",
+   "Mann"
+  ],
+  [
+   "The Hitchhiker’s Guide to the Galaxy",
+   "Adams"
+  ],
+  [
+   "Foundation",
+   "Asimov"
   ]
  ],
  "songs": [
@@ -723,6 +1043,166 @@
   [
    "Blinding Lights",
    "The Weeknd"
+  ],
+  [
+   "Let’s Dance",
+   "David Bowie"
+  ],
+  [
+   "Space Oddity",
+   "David Bowie"
+  ],
+  [
+   "Life on Mars?",
+   "David Bowie"
+  ],
+  [
+   "Lady in Red",
+   "Chris de Burgh"
+  ],
+  [
+   "Bad Guy",
+   "Billie Eilish"
+  ],
+  [
+   "Happy",
+   "Pharrell Williams"
+  ],
+  [
+   "Shape of You",
+   "Ed Sheeran"
+  ],
+  [
+   "Blowin’ in the Wind",
+   "Bob Dylan"
+  ],
+  [
+   "Hey Ya!",
+   "OutKast"
+  ],
+  [
+   "Crazy in Love",
+   "Beyoncé"
+  ],
+  [
+   "Umbrella",
+   "Rihanna"
+  ],
+  [
+   "Toxic",
+   "Britney Spears"
+  ],
+  [
+   "Material Girl",
+   "Madonna"
+  ],
+  [
+   "Purple Haze",
+   "Jimi Hendrix"
+  ],
+  [
+   "All Along the Watchtower",
+   "Jimi Hendrix"
+  ],
+  [
+   "Layla",
+   "Eric Clapton"
+  ],
+  [
+   "Tears in Heaven",
+   "Eric Clapton"
+  ],
+  [
+   "Sunshine of Your Love",
+   "Cream"
+  ],
+  [
+   "My Generation",
+   "The Who"
+  ],
+  [
+   "Baba O’Riley",
+   "The Who"
+  ],
+  [
+   "Won’t Get Fooled Again",
+   "The Who"
+  ],
+  [
+   "Satisfaction",
+   "The Rolling Stones"
+  ],
+  [
+   "Brown Sugar",
+   "The Rolling Stones"
+  ],
+  [
+   "Gimme Shelter",
+   "The Rolling Stones"
+  ],
+  [
+   "Jumpin’ Jack Flash",
+   "The Rolling Stones"
+  ],
+  [
+   "Waterloo",
+   "ABBA"
+  ],
+  [
+   "Mamma Mia",
+   "ABBA"
+  ],
+  [
+   "Money, Money, Money",
+   "ABBA"
+  ],
+  [
+   "Take a Chance on Me",
+   "ABBA"
+  ],
+  [
+   "Fernando",
+   "ABBA"
+  ],
+  [
+   "Jump",
+   "Van Halen"
+  ],
+  [
+   "Smooth Criminal",
+   "Michael Jackson"
+  ],
+  [
+   "Man in the Mirror",
+   "Michael Jackson"
+  ],
+  [
+   "I Want to Break Free",
+   "Queen"
+  ],
+  [
+   "Another One Bites the Dust",
+   "Queen"
+  ],
+  [
+   "Radio Ga Ga",
+   "Queen"
+  ],
+  [
+   "Killer Queen",
+   "Queen"
+  ],
+  [
+   "Somebody to Love",
+   "Queen"
+  ],
+  [
+   "We Are the Champions",
+   "Queen"
+  ],
+  [
+   "Don’t Stop Believin’",
+   "Journey"
   ]
  ],
  "syn": [
@@ -1024,6 +1504,206 @@
   [
    "Woman in Scarlet",
    "Lady in Red",
+   "song"
+  ],
+  [
+   "Contemporary Eras",
+   "Modern Times",
+   "movie"
+  ],
+  [
+   "The Bullion Stampede",
+   "The Gold Rush",
+   "movie"
+  ],
+  [
+   "The Deceased",
+   "The Departed",
+   "movie"
+  ],
+  [
+   "Lunar Glow",
+   "Moonlight",
+   "movie"
+  ],
+  [
+   "Cab Chauffeur",
+   "Taxi Driver",
+   "movie"
+  ],
+  [
+   "The Gleaming",
+   "The Shining",
+   "movie"
+  ],
+  [
+   "Cistern Hounds",
+   "Reservoir Dogs",
+   "movie"
+  ],
+  [
+   "Buccaneers of the West Indies",
+   "Pirates of the Caribbean",
+   "movie"
+  ],
+  [
+   "The Quick and the Enraged",
+   "The Fast and the Furious",
+   "movie"
+  ],
+  [
+   "Steel Fellow",
+   "Iron Man",
+   "movie"
+  ],
+  [
+   "Assignment Unfeasible",
+   "Mission: Impossible",
+   "movie"
+  ],
+  [
+   "Hoard Isle",
+   "Treasure Island",
+   "book"
+  ],
+  [
+   "The Pestilence",
+   "The Plague",
+   "book"
+  ],
+  [
+   "The Outsider",
+   "The Stranger",
+   "book"
+  ],
+  [
+   "The Transformation",
+   "The Metamorphosis",
+   "book"
+  ],
+  [
+   "A Goodbye to Weapons",
+   "A Farewell to Arms",
+   "book"
+  ],
+  [
+   "Dads and Lads",
+   "Fathers and Sons",
+   "book"
+  ],
+  [
+   "The Enchanted Peak",
+   "The Magic Mountain",
+   "book"
+  ],
+  [
+   "The Fool",
+   "The Idiot",
+   "book"
+  ],
+  [
+   "The Crimson Epistle",
+   "The Scarlet Letter",
+   "book"
+  ],
+  [
+   "The Summons of the Untamed",
+   "The Call of the Wild",
+   "book"
+  ],
+  [
+   "Pale Tusk",
+   "White Fang",
+   "book"
+  ],
+  [
+   "Conceit Carnival",
+   "Vanity Fair",
+   "book"
+  ],
+  [
+   "Distant from the Frenzied Throng",
+   "Far from the Madding Crowd",
+   "book"
+  ],
+  [
+   "The Leftovers of the Daytime",
+   "The Remains of the Day",
+   "book"
+  ],
+  [
+   "Never Release Me",
+   "Never Let Me Go",
+   "book"
+  ],
+  [
+   "The Noise and the Rage",
+   "The Sound and the Fury",
+   "book"
+  ],
+  [
+   "Gusting in the Breeze",
+   "Blowin’ in the Wind",
+   "song"
+  ],
+  [
+   "Violet Mist",
+   "Purple Haze",
+   "song"
+  ],
+  [
+   "Parasol",
+   "Umbrella",
+   "song"
+  ],
+  [
+   "Poisonous",
+   "Toxic",
+   "song"
+  ],
+  [
+   "Joyful",
+   "Happy",
+   "song"
+  ],
+  [
+   "Contentment",
+   "Satisfaction",
+   "song"
+  ],
+  [
+   "Murderous Empress",
+   "Killer Queen",
+   "song"
+  ],
+  [
+   "Sorrow Inn",
+   "Heartbreak Hotel",
+   "song"
+  ],
+  [
+   "Suave Felon",
+   "Smooth Criminal",
+   "song"
+  ],
+  [
+   "Grand Spheres of Flame",
+   "Great Balls of Fire",
+   "song"
+  ],
+  [
+   "Teardrops in Paradise",
+   "Tears in Heaven",
+   "song"
+  ],
+  [
+   "Insane in Adoration",
+   "Crazy in Love",
+   "song"
+  ],
+  [
+   "Fellow in the Looking Glass",
+   "Man in the Mirror",
    "song"
   ]
  ],
@@ -1377,6 +2057,156 @@
    "sombre",
    "Dark and serious in mood",
    "A sombre mood filled the room."
+  ],
+  [
+   "acrimonious",
+   "Bitter and angry in manner or words",
+   "The acrimonious divorce dragged on for years."
+  ],
+  [
+   "adamant",
+   "Refusing to change your mind",
+   "She was adamant that she would not sell the house."
+  ],
+  [
+   "amiable",
+   "Friendly and pleasant",
+   "He was an amiable companion on the long trip."
+  ],
+  [
+   "apathetic",
+   "Showing no interest or concern",
+   "Voters were apathetic and turnout was low."
+  ],
+  [
+   "audacious",
+   "Bold and willing to take risks",
+   "It was an audacious plan to cross the desert alone."
+  ],
+  [
+   "blithe",
+   "Carefree and not worried",
+   "She gave a blithe wave and walked into the storm."
+  ],
+  [
+   "brazen",
+   "Bold and shameless",
+   "It was a brazen lie, told with a straight face."
+  ],
+  [
+   "capricious",
+   "Given to sudden changes of mood or behaviour",
+   "The capricious king changed his mind daily."
+  ],
+  [
+   "complacent",
+   "Smugly satisfied and not trying to improve",
+   "The team grew complacent after three easy wins."
+  ],
+  [
+   "conspicuous",
+   "Easily seen; standing out",
+   "He felt conspicuous in a bright red coat."
+  ],
+  [
+   "contentious",
+   "Likely to cause argument",
+   "Immigration is a contentious issue in many countries."
+  ],
+  [
+   "copious",
+   "Abundant; in large amounts",
+   "She took copious notes during the lecture."
+  ],
+  [
+   "cordial",
+   "Warm and friendly, but polite",
+   "We received a cordial welcome from our hosts."
+  ],
+  [
+   "discreet",
+   "Careful not to attract attention or reveal secrets",
+   "A discreet assistant never repeated what she heard."
+  ],
+  [
+   "dubious",
+   "Doubtful; not to be trusted",
+   "I am dubious about his claim to be a millionaire."
+  ],
+  [
+   "eccentric",
+   "Unconventional and a little strange",
+   "Her eccentric uncle kept a goat in the garden."
+  ],
+  [
+   "exuberant",
+   "Full of energy and excitement",
+   "The exuberant crowd cheered for an hour."
+  ],
+  [
+   "flippant",
+   "Not treating something serious with respect",
+   "His flippant answer annoyed the examiner."
+  ],
+  [
+   "frivolous",
+   "Not serious; lacking purpose",
+   "She called the lawsuit frivolous and a waste of time."
+  ],
+  [
+   "idyllic",
+   "Peaceful and charming, like a perfect picture",
+   "They spent an idyllic week by the lake."
+  ],
+  [
+   "indolent",
+   "Lazy; avoiding effort",
+   "The indolent cat slept through the entire afternoon."
+  ],
+  [
+   "irate",
+   "Very angry",
+   "An irate customer demanded to see the manager."
+  ],
+  [
+   "judicious",
+   "Showing good judgement",
+   "A judicious investment of time pays off later."
+  ],
+  [
+   "laconic",
+   "Using very few words",
+   "His laconic reply was simply “Fine.”"
+  ],
+  [
+   "morose",
+   "Sullen and gloomy",
+   "He sat morose in the corner all evening."
+  ],
+  [
+   "nonchalant",
+   "Calm and seeming not to care",
+   "She shrugged in a nonchalant way after the crash."
+  ],
+  [
+   "obstinate",
+   "Stubbornly refusing to change",
+   "The obstinate mule would not move an inch."
+  ],
+  [
+   "opulent",
+   "Very rich and luxurious",
+   "The hotel lobby was opulent, full of gold and marble."
+  ],
+  [
+   "pensive",
+   "Quietly thinking, often a little sadly",
+   "She looked pensive as she watched the rain."
+  ],
+  [
+   "pompous",
+   "Self-important and too formal",
+   "The pompous speaker lectured us for an hour."
   ]
  ],
  "weak": [
