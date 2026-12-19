@@ -1,0 +1,1389 @@
+{
+ "movies": [
+  [
+   "The Godfather",
+   "Coppola, 1972"
+  ],
+  [
+   "The Shawshank Redemption",
+   "Darabont, 1994"
+  ],
+  [
+   "Gladiator",
+   "Scott, 2000"
+  ],
+  [
+   "The Prestige",
+   "Nolan, 2006"
+  ],
+  [
+   "Reservoir Dogs",
+   "Tarantino, 1992"
+  ],
+  [
+   "Forrest Gump",
+   "Zemeckis, 1994"
+  ],
+  [
+   "Jurassic Park",
+   "Spielberg, 1993"
+  ],
+  [
+   "Casablanca",
+   "Curtiz, 1942"
+  ],
+  [
+   "Apocalypse Now",
+   "Coppola, 1979"
+  ],
+  [
+   "Blade Runner",
+   "Scott, 1982"
+  ],
+  [
+   "The Matrix",
+   "Wachowskis, 1999"
+  ],
+  [
+   "The Dark Knight",
+   "Nolan, 2008"
+  ],
+  [
+   "Pulp Fiction",
+   "Tarantino, 1994"
+  ],
+  [
+   "Titanic",
+   "Cameron, 1997"
+  ],
+  [
+   "Goodfellas",
+   "Scorsese, 1990"
+  ],
+  [
+   "The Shining",
+   "Kubrick, 1980"
+  ],
+  [
+   "Fight Club",
+   "Fincher, 1999"
+  ],
+  [
+   "Taxi Driver",
+   "Scorsese, 1976"
+  ],
+  [
+   "Inception",
+   "Nolan, 2010"
+  ],
+  [
+   "Whiplash",
+   "Chazelle, 2014"
+  ],
+  [
+   "The Social Network",
+   "Fincher, 2010"
+  ],
+  [
+   "Saving Private Ryan",
+   "Spielberg, 1998"
+  ],
+  [
+   "The Silence of the Lambs",
+   "Demme, 1991"
+  ],
+  [
+   "Back to the Future",
+   "Zemeckis, 1985"
+  ],
+  [
+   "The Terminator",
+   "Cameron, 1984"
+  ],
+  [
+   "Psycho",
+   "Hitchcock, 1960"
+  ],
+  [
+   "Vertigo",
+   "Hitchcock, 1958"
+  ],
+  [
+   "Citizen Kane",
+   "Welles, 1941"
+  ],
+  [
+   "Schindler’s List",
+   "Spielberg, 1993"
+  ],
+  [
+   "Amadeus",
+   "Forman, 1984"
+  ],
+  [
+   "Raging Bull",
+   "Scorsese, 1980"
+  ],
+  [
+   "Chinatown",
+   "Polanski, 1974"
+  ],
+  [
+   "Jaws",
+   "Spielberg, 1975"
+  ],
+  [
+   "Rocky",
+   "Avildsen, 1976"
+  ],
+  [
+   "Platoon",
+   "Stone, 1986"
+  ],
+  [
+   "Memento",
+   "Nolan, 2000"
+  ],
+  [
+   "Interstellar",
+   "Nolan, 2014"
+  ],
+  [
+   "Parasite",
+   "Bong, 2019"
+  ],
+  [
+   "Oldboy",
+   "Park, 2003"
+  ],
+  [
+   "Pan’s Labyrinth",
+   "del Toro, 2006"
+  ],
+  [
+   "Lost in Translation",
+   "Coppola, 2003"
+  ],
+  [
+   "Good Will Hunting",
+   "Van Sant, 1997"
+  ],
+  [
+   "American Beauty",
+   "Mendes, 1999"
+  ],
+  [
+   "Gone Girl",
+   "Fincher, 2014"
+  ],
+  [
+   "No Country for Old Men",
+   "Coen brothers, 2007"
+  ],
+  [
+   "Fargo",
+   "Coen brothers, 1996"
+  ],
+  [
+   "The Big Lebowski",
+   "Coen brothers, 1998"
+  ],
+  [
+   "Trainspotting",
+   "Boyle, 1996"
+  ],
+  [
+   "Braveheart",
+   "Gibson, 1995"
+  ],
+  [
+   "The Departed",
+   "Scorsese, 2006"
+  ],
+  [
+   "Gravity",
+   "Cuarón, 2013"
+  ],
+  [
+   "Joker",
+   "Phillips, 2019"
+  ],
+  [
+   "Moonlight",
+   "Jenkins, 2016"
+  ],
+  [
+   "Arrival",
+   "Villeneuve, 2016"
+  ],
+  [
+   "Dunkirk",
+   "Nolan, 2017"
+  ],
+  [
+   "Oppenheimer",
+   "Nolan, 2023"
+  ],
+  [
+   "Cinema Paradiso",
+   "Tornatore, 1988"
+  ],
+  [
+   "The Third Man",
+   "Reed, 1949"
+  ],
+  [
+   "Rear Window",
+   "Hitchcock, 1954"
+  ],
+  [
+   "Scarface",
+   "De Palma, 1983"
+  ]
+ ],
+ "books": [
+  [
+   "Pride and Prejudice",
+   "Austen"
+  ],
+  [
+   "The Catcher in the Rye",
+   "Salinger"
+  ],
+  [
+   "Crime and Punishment",
+   "Dostoevsky"
+  ],
+  [
+   "Wuthering Heights",
+   "Brontë"
+  ],
+  [
+   "Brave New World",
+   "Huxley"
+  ],
+  [
+   "To Kill a Mockingbird",
+   "Lee"
+  ],
+  [
+   "The Great Gatsby",
+   "Fitzgerald"
+  ],
+  [
+   "Anna Karenina",
+   "Tolstoy"
+  ],
+  [
+   "Moby-Dick",
+   "Melville"
+  ],
+  [
+   "Middlemarch",
+   "Eliot"
+  ],
+  [
+   "Nineteen Eighty-Four",
+   "Orwell"
+  ],
+  [
+   "Animal Farm",
+   "Orwell"
+  ],
+  [
+   "Lord of the Flies",
+   "Golding"
+  ],
+  [
+   "The Lord of the Rings",
+   "Tolkien"
+  ],
+  [
+   "The Hobbit",
+   "Tolkien"
+  ],
+  [
+   "Little Women",
+   "Alcott"
+  ],
+  [
+   "Dracula",
+   "Stoker"
+  ],
+  [
+   "Frankenstein",
+   "Shelley"
+  ],
+  [
+   "Jane Eyre",
+   "Brontë"
+  ],
+  [
+   "Great Expectations",
+   "Dickens"
+  ],
+  [
+   "The Count of Monte Cristo",
+   "Dumas"
+  ],
+  [
+   "One Hundred Years of Solitude",
+   "García Márquez"
+  ],
+  [
+   "The Picture of Dorian Gray",
+   "Wilde"
+  ],
+  [
+   "Catch-22",
+   "Heller"
+  ],
+  [
+   "The Grapes of Wrath",
+   "Steinbeck"
+  ],
+  [
+   "Of Mice and Men",
+   "Steinbeck"
+  ],
+  [
+   "The Old Man and the Sea",
+   "Hemingway"
+  ],
+  [
+   "The Stranger",
+   "Camus"
+  ],
+  [
+   "The Master and Margarita",
+   "Bulgakov"
+  ],
+  [
+   "Siddhartha",
+   "Hesse"
+  ],
+  [
+   "The Little Prince",
+   "Saint-Exupéry"
+  ],
+  [
+   "The Time Machine",
+   "Wells"
+  ],
+  [
+   "War and Peace",
+   "Tolstoy"
+  ],
+  [
+   "Don Quixote",
+   "Cervantes"
+  ],
+  [
+   "Les Misérables",
+   "Hugo"
+  ],
+  [
+   "The Trial",
+   "Kafka"
+  ],
+  [
+   "The Metamorphosis",
+   "Kafka"
+  ],
+  [
+   "Rebecca",
+   "du Maurier"
+  ],
+  [
+   "Persuasion",
+   "Austen"
+  ],
+  [
+   "Sense and Sensibility",
+   "Austen"
+  ],
+  [
+   "Oliver Twist",
+   "Dickens"
+  ],
+  [
+   "David Copperfield",
+   "Dickens"
+  ],
+  [
+   "Heart of Darkness",
+   "Conrad"
+  ],
+  [
+   "Ulysses",
+   "Joyce"
+  ],
+  [
+   "Mrs Dalloway",
+   "Woolf"
+  ],
+  [
+   "To the Lighthouse",
+   "Woolf"
+  ],
+  [
+   "The Sun Also Rises",
+   "Hemingway"
+  ],
+  [
+   "A Farewell to Arms",
+   "Hemingway"
+  ],
+  [
+   "Beloved",
+   "Morrison"
+  ],
+  [
+   "The Color Purple",
+   "Walker"
+  ],
+  [
+   "Slaughterhouse-Five",
+   "Vonnegut"
+  ],
+  [
+   "Fahrenheit 451",
+   "Bradbury"
+  ],
+  [
+   "The Bell Jar",
+   "Plath"
+  ],
+  [
+   "Neuromancer",
+   "Gibson"
+  ],
+  [
+   "The Handmaid’s Tale",
+   "Atwood"
+  ],
+  [
+   "Life of Pi",
+   "Martel"
+  ],
+  [
+   "The Name of the Rose",
+   "Eco"
+  ],
+  [
+   "Perfume",
+   "Süskind"
+  ],
+  [
+   "The Alchemist",
+   "Coelho"
+  ],
+  [
+   "Lolita",
+   "Nabokov"
+  ]
+ ],
+ "songs": [
+  [
+   "Hotel California",
+   "Eagles"
+  ],
+  [
+   "Bohemian Rhapsody",
+   "Queen"
+  ],
+  [
+   "Imagine",
+   "Lennon"
+  ],
+  [
+   "Smells Like Teen Spirit",
+   "Nirvana"
+  ],
+  [
+   "Purple Rain",
+   "Prince"
+  ],
+  [
+   "Smoke on the Water",
+   "Deep Purple"
+  ],
+  [
+   "Wonderwall",
+   "Oasis"
+  ],
+  [
+   "Dancing Queen",
+   "ABBA"
+  ],
+  [
+   "Rolling in the Deep",
+   "Adele"
+  ],
+  [
+   "Stayin’ Alive",
+   "Bee Gees"
+  ],
+  [
+   "Hey Jude",
+   "The Beatles"
+  ],
+  [
+   "Yesterday",
+   "The Beatles"
+  ],
+  [
+   "Let It Be",
+   "The Beatles"
+  ],
+  [
+   "Blackbird",
+   "The Beatles"
+  ],
+  [
+   "Yellow Submarine",
+   "The Beatles"
+  ],
+  [
+   "Come Together",
+   "The Beatles"
+  ],
+  [
+   "With a Little Help from My Friends",
+   "The Beatles"
+  ],
+  [
+   "Stairway to Heaven",
+   "Led Zeppelin"
+  ],
+  [
+   "Whole Lotta Love",
+   "Led Zeppelin"
+  ],
+  [
+   "Kashmir",
+   "Led Zeppelin"
+  ],
+  [
+   "Billie Jean",
+   "Michael Jackson"
+  ],
+  [
+   "Thriller",
+   "Michael Jackson"
+  ],
+  [
+   "Beat It",
+   "Michael Jackson"
+  ],
+  [
+   "Like a Rolling Stone",
+   "Bob Dylan"
+  ],
+  [
+   "Wish You Were Here",
+   "Pink Floyd"
+  ],
+  [
+   "Comfortably Numb",
+   "Pink Floyd"
+  ],
+  [
+   "Another Brick in the Wall",
+   "Pink Floyd"
+  ],
+  [
+   "Sweet Child o’ Mine",
+   "Guns N’ Roses"
+  ],
+  [
+   "Livin’ on a Prayer",
+   "Bon Jovi"
+  ],
+  [
+   "Born to Run",
+   "Springsteen"
+  ],
+  [
+   "Dancing in the Dark",
+   "Springsteen"
+  ],
+  [
+   "Hallelujah",
+   "Leonard Cohen"
+  ],
+  [
+   "Sultans of Swing",
+   "Dire Straits"
+  ],
+  [
+   "Under Pressure",
+   "Queen and Bowie"
+  ],
+  [
+   "Don’t Stop Me Now",
+   "Queen"
+  ],
+  [
+   "We Will Rock You",
+   "Queen"
+  ],
+  [
+   "Take On Me",
+   "a-ha"
+  ],
+  [
+   "Superstition",
+   "Stevie Wonder"
+  ],
+  [
+   "Respect",
+   "Aretha Franklin"
+  ],
+  [
+   "What’s Going On",
+   "Marvin Gaye"
+  ],
+  [
+   "I Will Survive",
+   "Gloria Gaynor"
+  ],
+  [
+   "Dream On",
+   "Aerosmith"
+  ],
+  [
+   "Paint It Black",
+   "The Rolling Stones"
+  ],
+  [
+   "Sympathy for the Devil",
+   "The Rolling Stones"
+  ],
+  [
+   "Light My Fire",
+   "The Doors"
+  ],
+  [
+   "Riders on the Storm",
+   "The Doors"
+  ],
+  [
+   "Every Breath You Take",
+   "The Police"
+  ],
+  [
+   "Careless Whisper",
+   "George Michael"
+  ],
+  [
+   "Time After Time",
+   "Cyndi Lauper"
+  ],
+  [
+   "Like a Prayer",
+   "Madonna"
+  ],
+  [
+   "Roxanne",
+   "The Police"
+  ],
+  [
+   "Total Eclipse of the Heart",
+   "Bonnie Tyler"
+  ],
+  [
+   "Mr. Brightside",
+   "The Killers"
+  ],
+  [
+   "Creep",
+   "Radiohead"
+  ],
+  [
+   "Losing My Religion",
+   "R.E.M."
+  ],
+  [
+   "Nothing Else Matters",
+   "Metallica"
+  ],
+  [
+   "Back in Black",
+   "AC/DC"
+  ],
+  [
+   "Highway to Hell",
+   "AC/DC"
+  ],
+  [
+   "Someone Like You",
+   "Adele"
+  ],
+  [
+   "Blinding Lights",
+   "The Weeknd"
+  ]
+ ],
+ "syn": [
+  [
+   "Vanished with the Breeze",
+   "Gone with the Wind",
+   "movie"
+  ],
+  [
+   "The Feline Sovereign",
+   "The Lion King",
+   "movie"
+  ],
+  [
+   "Master of the Insects",
+   "Lord of the Flies",
+   "book"
+  ],
+  [
+   "Conflict and Tranquility",
+   "War and Peace",
+   "book"
+  ],
+  [
+   "Loveliness and the Brute",
+   "Beauty and the Beast",
+   "movie"
+  ],
+  [
+   "Of Rodents and Humans",
+   "Of Mice and Men",
+   "book"
+  ],
+  [
+   "Celestial Conflicts",
+   "Star Wars",
+   "movie"
+  ],
+  [
+   "Return to Tomorrow",
+   "Back to the Future",
+   "movie"
+  ],
+  [
+   "Golden Underwater Vessel",
+   "Yellow Submarine",
+   "song"
+  ],
+  [
+   "Waltzing in the Gloom",
+   "Dancing in the Dark",
+   "song"
+  ],
+  [
+   "Plaything Tale",
+   "Toy Story",
+   "movie"
+  ],
+  [
+   "Attractive Lady",
+   "Pretty Woman",
+   "movie"
+  ],
+  [
+   "Deceased Bards Club",
+   "Dead Poets Society",
+   "movie"
+  ],
+  [
+   "The Quiet of the Sheep",
+   "The Silence of the Lambs",
+   "movie"
+  ],
+  [
+   "Brawl Society",
+   "Fight Club",
+   "movie"
+  ],
+  [
+   "Misplaced in Interpretation",
+   "Lost in Translation",
+   "movie"
+  ],
+  [
+   "Vanished Lady",
+   "Gone Girl",
+   "movie"
+  ],
+  [
+   "Dozing Loveliness",
+   "Sleeping Beauty",
+   "movie"
+  ],
+  [
+   "The Grand Breakout",
+   "The Great Escape",
+   "movie"
+  ],
+  [
+   "Effortless Horseman",
+   "Easy Rider",
+   "movie"
+  ],
+  [
+   "Crooning in the Downpour",
+   "Singin’ in the Rain",
+   "movie"
+  ],
+  [
+   "World of the Primates",
+   "Planet of the Apes",
+   "movie"
+  ],
+  [
+   "Evening at the Gallery",
+   "Night at the Museum",
+   "movie"
+  ],
+  [
+   "The Unseen Fellow",
+   "The Invisible Man",
+   "movie"
+  ],
+  [
+   "Nasty Ladies",
+   "Mean Girls",
+   "movie"
+  ],
+  [
+   "The Shadowy Chevalier",
+   "The Dark Knight",
+   "movie"
+  ],
+  [
+   "Haughtiness and Bias",
+   "Pride and Prejudice",
+   "book"
+  ],
+  [
+   "The Elderly Fellow and the Ocean",
+   "The Old Man and the Sea",
+   "book"
+  ],
+  [
+   "Beast Ranch",
+   "Animal Farm",
+   "book"
+  ],
+  [
+   "The Tiny Monarch",
+   "The Little Prince",
+   "book"
+  ],
+  [
+   "The Temporal Device",
+   "The Time Machine",
+   "book"
+  ],
+  [
+   "Grand Anticipations",
+   "Great Expectations",
+   "book"
+  ],
+  [
+   "Offence and Penalty",
+   "Crime and Punishment",
+   "book"
+  ],
+  [
+   "Gusty Hilltops",
+   "Wuthering Heights",
+   "book"
+  ],
+  [
+   "Petite Ladies",
+   "Little Women",
+   "book"
+  ],
+  [
+   "The Berries of Rage",
+   "The Grapes of Wrath",
+   "book"
+  ],
+  [
+   "To Slay a Songbird",
+   "To Kill a Mockingbird",
+   "book"
+  ],
+  [
+   "Reason and Sentimentality",
+   "Sense and Sensibility",
+   "book"
+  ],
+  [
+   "Core of Gloom",
+   "Heart of Darkness",
+   "book"
+  ],
+  [
+   "The Star Likewise Ascends",
+   "The Sun Also Rises",
+   "book"
+  ],
+  [
+   "A Story of Twin Metropolises",
+   "A Tale of Two Cities",
+   "book"
+  ],
+  [
+   "Conflict of the Planets",
+   "War of the Worlds",
+   "book"
+  ],
+  [
+   "Voyage to the Core of the Globe",
+   "Journey to the Center of the Earth",
+   "book"
+  ],
+  [
+   "The Famine Contests",
+   "The Hunger Games",
+   "book"
+  ],
+  [
+   "Violet Downpour",
+   "Purple Rain",
+   "song"
+  ],
+  [
+   "Haze on the Lake",
+   "Smoke on the Water",
+   "song"
+  ],
+  [
+   "Motorway to Inferno",
+   "Highway to Hell",
+   "song"
+  ],
+  [
+   "Returned in Ebony",
+   "Back in Black",
+   "song"
+  ],
+  [
+   "Waltzing Empress",
+   "Dancing Queen",
+   "song"
+  ],
+  [
+   "Tumbling in the Abyss",
+   "Rolling in the Deep",
+   "song"
+  ],
+  [
+   "Steps to Paradise",
+   "Stairway to Heaven",
+   "song"
+  ],
+  [
+   "I Shall Endure",
+   "I Will Survive",
+   "song"
+  ],
+  [
+   "Compassion for the Fiend",
+   "Sympathy for the Devil",
+   "song"
+  ],
+  [
+   "Horsemen in the Tempest",
+   "Riders on the Storm",
+   "song"
+  ],
+  [
+   "Snugly Insensible",
+   "Comfortably Numb",
+   "song"
+  ],
+  [
+   "We Are the Victors",
+   "We Are the Champions",
+   "song"
+  ],
+  [
+   "Dazzling Beams",
+   "Blinding Lights",
+   "song"
+  ],
+  [
+   "Wicked Fellow",
+   "Bad Guy",
+   "song"
+  ],
+  [
+   "Cosmos Peculiarity",
+   "Space Oddity",
+   "song"
+  ],
+  [
+   "Woman in Scarlet",
+   "Lady in Red",
+   "song"
+  ]
+ ],
+ "words": [
+  [
+   "desultory",
+   "Half-hearted and without a plan or purpose",
+   "He made a few desultory attempts to tidy the room before giving up."
+  ],
+  [
+   "disdainful",
+   "Looking down on something as unworthy",
+   "She gave a disdainful glance at the cheap souvenirs."
+  ],
+  [
+   "lucid",
+   "Clearly expressed; thinking clearly",
+   "Her lucid explanation made the tax rules easy to follow."
+  ],
+  [
+   "procrastinator",
+   "A person who puts off things they should do now",
+   "As a chronic procrastinator, he starts every report the night before."
+  ],
+  [
+   "wistful",
+   "Gently sad, longing for the past or something out of reach",
+   "He gave a wistful smile at his old school photographs."
+  ],
+  [
+   "scrupulous",
+   "Extremely careful to be honest and proper",
+   "She was scrupulous about declaring every penny of income."
+  ],
+  [
+   "loquacious",
+   "Talkative, in a fluent and lively way",
+   "My loquacious neighbour turns a two-minute hello into half an hour."
+  ],
+  [
+   "candid",
+   "Honest and direct, even when it is uncomfortable",
+   "He gave a candid assessment of the project’s chances."
+  ],
+  [
+   "prudent",
+   "Wise and sensible in planning for the future",
+   "It was prudent to save some money before quitting her job."
+  ],
+  [
+   "terse",
+   "Using very few words, sounding abrupt",
+   "His terse reply, “No comment,” ended the interview."
+  ],
+  [
+   "erudite",
+   "Deeply learned through much reading and study",
+   "The erudite professor discussed poetry and physics in one lecture."
+  ],
+  [
+   "inevitable",
+   "Certain to happen; impossible to avoid",
+   "With so many players injured, defeat seemed inevitable."
+  ],
+  [
+   "assuage",
+   "To make pain, fear or worry less severe",
+   "The statement aimed to assuage customers’ fears."
+  ],
+  [
+   "gregarious",
+   "Sociable; enjoying other people’s company",
+   "He is a gregarious host who makes every guest welcome."
+  ],
+  [
+   "frugal",
+   "Careful with money and avoiding waste",
+   "She lived a frugal life, cooking at home."
+  ],
+  [
+   "ephemeral",
+   "Lasting only a very short time",
+   "Fame can be ephemeral; a viral post is forgotten in days."
+  ],
+  [
+   "taciturn",
+   "Speaking very little; quiet and reserved",
+   "The taciturn farmer answered every question with one word."
+  ],
+  [
+   "verbose",
+   "Using more words than necessary",
+   "The report was so verbose that the key point came on page ten."
+  ],
+  [
+   "deferential",
+   "Politely respectful and willing to yield",
+   "The young lawyer was deferential to the senior partner."
+  ],
+  [
+   "ubiquitous",
+   "Present everywhere at the same time",
+   "Smartphones have become ubiquitous."
+  ],
+  [
+   "altruistic",
+   "Unselfishly concerned for the wellbeing of others",
+   "Her altruistic decision to donate a kidney surprised everyone."
+  ],
+  [
+   "ambiguous",
+   "Open to more than one meaning; unclear",
+   "The contract’s wording was ambiguous, so each side read it differently."
+  ],
+  [
+   "appalling",
+   "Shockingly bad",
+   "The hotel’s conditions were appalling."
+  ],
+  [
+   "buoyant",
+   "Cheerful and lively",
+   "After the good news, the team was in a buoyant mood."
+  ],
+  [
+   "concise",
+   "Brief and clearly expressed",
+   "Please keep your report concise."
+  ],
+  [
+   "credulous",
+   "Too ready to believe things",
+   "A credulous buyer believed the car had never crashed."
+  ],
+  [
+   "meticulous",
+   "Very careful about detail",
+   "She is meticulous about checking every figure."
+  ],
+  [
+   "obsolete",
+   "No longer used because something better replaced it",
+   "Floppy disks became obsolete."
+  ],
+  [
+   "pedant",
+   "Someone overly concerned with minor rules or details",
+   "The pedant corrected my grammar mid-sentence."
+  ],
+  [
+   "reluctant",
+   "Unwilling; hesitant",
+   "He was reluctant to share his plans."
+  ],
+  [
+   "resilient",
+   "Able to recover quickly from difficulties",
+   "Small businesses proved resilient during the downturn."
+  ],
+  [
+   "sporadic",
+   "Happening occasionally and irregularly",
+   "Sporadic rain interrupted the match."
+  ],
+  [
+   "benevolent",
+   "Kind and wanting to do good",
+   "The benevolent donor paid for a new school."
+  ],
+  [
+   "aloof",
+   "Distant and not friendly or involved",
+   "He remained aloof at the party."
+  ],
+  [
+   "arduous",
+   "Very difficult and tiring",
+   "The arduous climb took six hours."
+  ],
+  [
+   "austere",
+   "Strict and plain, without comfort or decoration",
+   "The monks lived an austere life."
+  ],
+  [
+   "belligerent",
+   "Hostile and aggressive",
+   "The belligerent customer shouted at the staff."
+  ],
+  [
+   "cynical",
+   "Believing people act only from selfish motives",
+   "She was cynical about the politician’s promises."
+  ],
+  [
+   "diligent",
+   "Hardworking and careful",
+   "A diligent student, he revised every evening."
+  ],
+  [
+   "eloquent",
+   "Fluent and persuasive in speaking",
+   "An eloquent speech moved the audience."
+  ],
+  [
+   "elusive",
+   "Hard to find, catch or remember",
+   "The elusive answer escaped him."
+  ],
+  [
+   "enigmatic",
+   "Mysterious and hard to understand",
+   "Her enigmatic smile puzzled everyone."
+  ],
+  [
+   "fastidious",
+   "Very fussy about neatness and detail",
+   "He is fastidious about his appearance."
+  ],
+  [
+   "fickle",
+   "Changing often and unpredictably",
+   "Her moods were as fickle as the weather."
+  ],
+  [
+   "gullible",
+   "Easily tricked",
+   "Gullible tourists bought the fake watches."
+  ],
+  [
+   "haughty",
+   "Proud and looking down on others",
+   "She gave the waiter a haughty stare."
+  ],
+  [
+   "impartial",
+   "Treating all sides fairly",
+   "A judge must be impartial."
+  ],
+  [
+   "impetuous",
+   "Acting quickly without thinking",
+   "His impetuous decision cost him dearly."
+  ],
+  [
+   "insidious",
+   "Spreading harmfully without being noticed",
+   "An insidious disease spread unnoticed."
+  ],
+  [
+   "jovial",
+   "Cheerful and friendly",
+   "Our jovial host kept everyone laughing."
+  ],
+  [
+   "lethargic",
+   "Sluggish and without energy",
+   "The heat left us lethargic."
+  ],
+  [
+   "magnanimous",
+   "Generous and forgiving, especially to a rival",
+   "The magnanimous winner praised her opponent."
+  ],
+  [
+   "mundane",
+   "Ordinary and dull",
+   "He longed to escape his mundane routine."
+  ],
+  [
+   "nostalgic",
+   "Longing fondly for the past",
+   "The old song made her nostalgic."
+  ],
+  [
+   "ominous",
+   "Suggesting something bad will happen",
+   "Ominous clouds gathered over the hills."
+  ],
+  [
+   "pragmatic",
+   "Practical rather than idealistic",
+   "She took a pragmatic approach to the problem."
+  ],
+  [
+   "reticent",
+   "Reluctant to speak about your thoughts",
+   "He was reticent about his past."
+  ],
+  [
+   "serene",
+   "Calm and peaceful",
+   "The lake was serene at dawn."
+  ],
+  [
+   "stoic",
+   "Enduring hardship without complaint",
+   "He stayed stoic through the pain."
+  ],
+  [
+   "tenacious",
+   "Holding on firmly; very determined",
+   "A tenacious lawyer, she never gave up."
+  ],
+  [
+   "trivial",
+   "Of little importance",
+   "They argued over a trivial matter."
+  ],
+  [
+   "vindictive",
+   "Wanting revenge",
+   "A vindictive rival spread rumours about her."
+  ],
+  [
+   "volatile",
+   "Likely to change suddenly",
+   "The market was volatile all week."
+  ],
+  [
+   "zealous",
+   "Full of energy for a cause",
+   "A zealous supporter, he never missed a match."
+  ],
+  [
+   "ardent",
+   "Passionate and enthusiastic",
+   "An ardent fan, she queued all night."
+  ],
+  [
+   "lenient",
+   "Not strict, especially in punishing",
+   "The judge was lenient with first offenders."
+  ],
+  [
+   "meagre",
+   "Very small in amount",
+   "They shared a meagre meal of bread and water."
+  ],
+  [
+   "placid",
+   "Calm and not easily upset",
+   "A placid child, he rarely cried."
+  ],
+  [
+   "skeptical",
+   "Doubting until shown evidence",
+   "I am skeptical about the claim."
+  ],
+  [
+   "sombre",
+   "Dark and serious in mood",
+   "A sombre mood filled the room."
+  ]
+ ],
+ "weak": [
+  "desultory",
+  "disdainful",
+  "lucid",
+  "procrastinator",
+  "wistful"
+ ]
+}
