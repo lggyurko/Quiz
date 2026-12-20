@@ -24,7 +24,7 @@ button.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .def{font:italic 20px/1.45 Georgia,serif;margin:0 0 18px}
 input{width:100%;font:inherit;padding:13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .row{display:flex;gap:8px;margin-top:12px}.row button{flex:1}
-#msg{min-height:1.6em;margin:12px 0 0;color:var(--mute)}
+#msg{min-height:1.6em;margin:12px 0 0;color:var(--mute)}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.opt{flex:1 1 30%}
 .prog{color:var(--mute);font-size:14px;margin:14px 0 0}
 .ans{font-size:20px;margin:0 0 8px}.good{color:var(--ok)}.miss{color:var(--bad)}
 mark{background:var(--hl);color:#17302e;padding:0 4px;border-radius:4px}
@@ -36,7 +36,7 @@ ul{padding-left:20px}
 </main>
 <script>
 let D;
-const CATS={mixed:"Mixed",movies:"Movies",books:"Books",songs:"Songs",syn:"Synonyms",words:"Words"};
+const CATS={mixed:"Mixed",movies:"Movies",books:"Books",songs:"Songs",synmovies:"Synonym movies",synbooks:"Synonym books",synsongs:"Synonym songs",words:"Words"};
 const GAP=[0,0,1,3,7,21];
 const $=s=>document.querySelector(s);
 let S={};try{S=JSON.parse(localStorage.getItem("quizv1")||"{}")}catch(e){}
@@ -45,9 +45,9 @@ const norm=s=>s.toLowerCase().replace(/^(the|a|an)\s+/,"").replace(/[^a-z0-9]/g,
 function lev(a,b){const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return m[b.length]}
 function match(a,t){a=norm(a);t=norm(t);if(!a)return false;return lev(a,t)<=(t.length>9?2:t.length>4?1:0)}
 function items(c){
- if(c==="mixed")return["movies","books","songs","syn","words"].flatMap(items);
+ if(c==="mixed")return["movies","books","songs","synmovies","synbooks","synsongs","words"].flatMap(items);
  if(c==="words")return D.words.map(x=>({id:"words:"+x[0],cat:c,ans:x[0],def:x[1],ex:x[2]}));
- if(c==="syn")return D.syn.map(x=>({id:"syn:"+x[1],cat:c,ans:x[1],clue:x[0],kind:x[2]}));
+ if(c.startsWith("syn"))return D[c].map(x=>({id:"syn:"+x[1],cat:c,ans:x[1],clue:x[0]}));
  return D[c].map(x=>({id:c+":"+x[0],cat:c,ans:x[0],info:x[1],clue:x[0].replace(/[aeiou]/gi,"").replace(/[^a-z0-9]/gi,"").toUpperCase()}));
 }
 function pick(){
@@ -70,16 +70,23 @@ function home(){
 function next(){
  if(R.n>=5)return done();
  const it=pick();R.cur=it;R.h=false;R.used.add(it.id);R.n++;
- const lab={movies:"Movie title, vowels removed, no spaces",books:"Book title, vowels removed, no spaces",songs:"Song title, vowels removed, no spaces",syn:"Title in synonyms ("+it.kind+")",words:"Word starting with “"+it.ans[0].toUpperCase()+"”"}[it.cat];
- const body=it.cat==="words"?'<p class="def">'+it.def+'</p>':'<p class="'+(it.cat==="syn"?"syn":"clue")+'">'+it.clue+'</p>';
- $("#v").innerHTML='<div class="card"><p class="lab">'+lab+'</p>'+body+'<input id="a" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer"><div class="row"><button id="chk">Check</button><button class="g" id="hint">Hint</button><button class="g" id="pass">Pass</button></div><p id="msg"></p><p class="prog">Challenge '+R.n+' of 5</p></div>';
+ const lab={movies:"Movie title, vowels removed, no spaces",books:"Book title, vowels removed, no spaces",songs:"Song title, vowels removed, no spaces",synmovies:"Movie title in synonyms",synbooks:"Book title in synonyms",synsongs:"Song title in synonyms",words:"Word starting with “"+it.ans[0].toUpperCase()+"”"}[it.cat];
+ const body=it.cat==="words"?'<p class="def">'+it.def+'</p>':'<p class="'+(it.cat.startsWith("syn")?"syn":"clue")+'">'+it.clue+'</p>';
+ $("#v").innerHTML='<div class="card"><p class="lab">'+lab+'</p>'+body+'<input id="a" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer"><div class="row"><button id="chk">Check</button><button class="g" id="hint">Hint</button><button class="g" id="pass">Pass</button></div><div id="msg"></div><p class="prog">Challenge '+R.n+' of 5</p></div>';
  $("#chk").onclick=check;$("#hint").onclick=hint;$("#pass").onclick=()=>settle(false);
  $("#a").addEventListener("keydown",e=>{if(e.key==="Enter")check()});$("#a").focus();
 }
 function hint(){
  const it=R.cur;R.h=true;
+ if(it.cat==="words"){
+  const sh=a=>a.sort(()=>Math.random()-.5),pool=((D.decoys||{})[it.ans[0].toLowerCase()]||[]).filter(w=>w!==it.ans);
+  const opts=sh(sh(pool.slice()).slice(0,2).concat(it.ans));
+  $("#msg").innerHTML='Which one is it?<div class="opts">'+opts.map(o=>'<button class="g opt">'+o+'</button>').join("")+'</div>';
+  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(b.textContent===it.ans)settle(true);else{b.disabled=true;b.style.opacity=.4}});
+  return;
+ }
  const pat=it.ans.split(/\s+/).map(w=>w[0]+"_".repeat(w.length-1)).join("  ");
- $("#msg").textContent=it.cat==="words"?it.ans.length+" letters. “"+it.ex.replace(new RegExp(it.ans,"i"),"_____")+"”":pat+(it.info?"  ("+it.info+")":"");
+ $("#msg").textContent=pat+(it.info?"  ("+it.info+")":"");
 }
 function check(){
  if(match($("#a").value,R.cur.ans))settle(true);else $("#msg").textContent="Not quite. Try again, ask for a hint, or pass.";
@@ -97,5 +104,6 @@ function done(){
  $("#v").innerHTML='<div class="card"><p class="ans">You got '+R.ok+' of 5.</p>'+(R.miss.length?'<p>These will come back soon:</p><ul>'+R.miss.map(m=>'<li><mark>'+m+'</mark></li>').join("")+'</ul>':'<p>No misses this round.</p>')+'<div class="row"><button id="again">Another round</button><button class="g" id="hm">Categories</button></div></div>';
  $("#again").onclick=()=>{R={cat:R.cat,n:0,ok:0,used:new Set(),miss:[]};next()};$("#hm").onclick=home;
 }
-fetch("data.json").then(r=>r.json()).then(d=>{D=d;(d.weak||[]).forEach(w=>{if(!S["words:"+w])S["words:"+w]={box:1,due:0}});home()}).catch(()=>{$("#v").textContent="Could not load data.json. Open this page from a web address, not from a local file."});
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;(d.weak||[]).forEach(w=>{if(!S["words:"+w])S["words:"+w]={box:1,due:0}});home()}).catch(()=>{$("#v").textContent="Could not load data.json. Open this page from a web address, not from a local file."});
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script></body></html>

@@ -1205,506 +1205,1210 @@
    "Journey"
   ]
  ],
- "syn": [
+ "synmovies": [
   [
    "Vanished with the Breeze",
-   "Gone with the Wind",
-   "movie"
+   "Gone with the Wind"
   ],
   [
    "The Feline Sovereign",
-   "The Lion King",
-   "movie"
-  ],
-  [
-   "Master of the Insects",
-   "Lord of the Flies",
-   "book"
-  ],
-  [
-   "Conflict and Tranquility",
-   "War and Peace",
-   "book"
+   "The Lion King"
   ],
   [
    "Loveliness and the Brute",
-   "Beauty and the Beast",
-   "movie"
-  ],
-  [
-   "Of Rodents and Humans",
-   "Of Mice and Men",
-   "book"
+   "Beauty and the Beast"
   ],
   [
    "Celestial Conflicts",
-   "Star Wars",
-   "movie"
+   "Star Wars"
   ],
   [
    "Return to Tomorrow",
-   "Back to the Future",
-   "movie"
-  ],
-  [
-   "Golden Underwater Vessel",
-   "Yellow Submarine",
-   "song"
-  ],
-  [
-   "Waltzing in the Gloom",
-   "Dancing in the Dark",
-   "song"
+   "Back to the Future"
   ],
   [
    "Plaything Tale",
-   "Toy Story",
-   "movie"
+   "Toy Story"
   ],
   [
    "Attractive Lady",
-   "Pretty Woman",
-   "movie"
+   "Pretty Woman"
   ],
   [
    "Deceased Bards Club",
-   "Dead Poets Society",
-   "movie"
+   "Dead Poets Society"
   ],
   [
    "The Quiet of the Sheep",
-   "The Silence of the Lambs",
-   "movie"
+   "The Silence of the Lambs"
   ],
   [
    "Brawl Society",
-   "Fight Club",
-   "movie"
+   "Fight Club"
   ],
   [
    "Misplaced in Interpretation",
-   "Lost in Translation",
-   "movie"
+   "Lost in Translation"
   ],
   [
    "Vanished Lady",
-   "Gone Girl",
-   "movie"
+   "Gone Girl"
   ],
   [
    "Dozing Loveliness",
-   "Sleeping Beauty",
-   "movie"
+   "Sleeping Beauty"
   ],
   [
    "The Grand Breakout",
-   "The Great Escape",
-   "movie"
+   "The Great Escape"
   ],
   [
    "Effortless Horseman",
-   "Easy Rider",
-   "movie"
+   "Easy Rider"
   ],
   [
    "Crooning in the Downpour",
-   "Singin’ in the Rain",
-   "movie"
+   "Singin’ in the Rain"
   ],
   [
    "World of the Primates",
-   "Planet of the Apes",
-   "movie"
+   "Planet of the Apes"
   ],
   [
    "Evening at the Gallery",
-   "Night at the Museum",
-   "movie"
+   "Night at the Museum"
   ],
   [
    "The Unseen Fellow",
-   "The Invisible Man",
-   "movie"
+   "The Invisible Man"
   ],
   [
    "Nasty Ladies",
-   "Mean Girls",
-   "movie"
+   "Mean Girls"
   ],
   [
    "The Shadowy Chevalier",
-   "The Dark Knight",
-   "movie"
-  ],
-  [
-   "Haughtiness and Bias",
-   "Pride and Prejudice",
-   "book"
-  ],
-  [
-   "The Elderly Fellow and the Ocean",
-   "The Old Man and the Sea",
-   "book"
-  ],
-  [
-   "Beast Ranch",
-   "Animal Farm",
-   "book"
-  ],
-  [
-   "The Tiny Monarch",
-   "The Little Prince",
-   "book"
-  ],
-  [
-   "The Temporal Device",
-   "The Time Machine",
-   "book"
-  ],
-  [
-   "Grand Anticipations",
-   "Great Expectations",
-   "book"
-  ],
-  [
-   "Offence and Penalty",
-   "Crime and Punishment",
-   "book"
-  ],
-  [
-   "Gusty Hilltops",
-   "Wuthering Heights",
-   "book"
-  ],
-  [
-   "Petite Ladies",
-   "Little Women",
-   "book"
-  ],
-  [
-   "The Berries of Rage",
-   "The Grapes of Wrath",
-   "book"
-  ],
-  [
-   "To Slay a Songbird",
-   "To Kill a Mockingbird",
-   "book"
-  ],
-  [
-   "Reason and Sentimentality",
-   "Sense and Sensibility",
-   "book"
-  ],
-  [
-   "Core of Gloom",
-   "Heart of Darkness",
-   "book"
-  ],
-  [
-   "The Star Likewise Ascends",
-   "The Sun Also Rises",
-   "book"
-  ],
-  [
-   "A Story of Twin Metropolises",
-   "A Tale of Two Cities",
-   "book"
-  ],
-  [
-   "Conflict of the Planets",
-   "War of the Worlds",
-   "book"
-  ],
-  [
-   "Voyage to the Core of the Globe",
-   "Journey to the Center of the Earth",
-   "book"
-  ],
-  [
-   "The Famine Contests",
-   "The Hunger Games",
-   "book"
-  ],
-  [
-   "Violet Downpour",
-   "Purple Rain",
-   "song"
-  ],
-  [
-   "Haze on the Lake",
-   "Smoke on the Water",
-   "song"
-  ],
-  [
-   "Motorway to Inferno",
-   "Highway to Hell",
-   "song"
-  ],
-  [
-   "Returned in Ebony",
-   "Back in Black",
-   "song"
-  ],
-  [
-   "Waltzing Empress",
-   "Dancing Queen",
-   "song"
-  ],
-  [
-   "Tumbling in the Abyss",
-   "Rolling in the Deep",
-   "song"
-  ],
-  [
-   "Steps to Paradise",
-   "Stairway to Heaven",
-   "song"
-  ],
-  [
-   "I Shall Endure",
-   "I Will Survive",
-   "song"
-  ],
-  [
-   "Compassion for the Fiend",
-   "Sympathy for the Devil",
-   "song"
-  ],
-  [
-   "Horsemen in the Tempest",
-   "Riders on the Storm",
-   "song"
-  ],
-  [
-   "Snugly Insensible",
-   "Comfortably Numb",
-   "song"
-  ],
-  [
-   "We Are the Victors",
-   "We Are the Champions",
-   "song"
-  ],
-  [
-   "Dazzling Beams",
-   "Blinding Lights",
-   "song"
-  ],
-  [
-   "Wicked Fellow",
-   "Bad Guy",
-   "song"
-  ],
-  [
-   "Cosmos Peculiarity",
-   "Space Oddity",
-   "song"
-  ],
-  [
-   "Woman in Scarlet",
-   "Lady in Red",
-   "song"
+   "The Dark Knight"
   ],
   [
    "Contemporary Eras",
-   "Modern Times",
-   "movie"
+   "Modern Times"
   ],
   [
    "The Bullion Stampede",
-   "The Gold Rush",
-   "movie"
+   "The Gold Rush"
   ],
   [
    "The Deceased",
-   "The Departed",
-   "movie"
+   "The Departed"
   ],
   [
    "Lunar Glow",
-   "Moonlight",
-   "movie"
+   "Moonlight"
   ],
   [
    "Cab Chauffeur",
-   "Taxi Driver",
-   "movie"
+   "Taxi Driver"
   ],
   [
    "The Gleaming",
-   "The Shining",
-   "movie"
+   "The Shining"
   ],
   [
    "Cistern Hounds",
-   "Reservoir Dogs",
-   "movie"
+   "Reservoir Dogs"
   ],
   [
    "Buccaneers of the West Indies",
-   "Pirates of the Caribbean",
-   "movie"
+   "Pirates of the Caribbean"
   ],
   [
    "The Quick and the Enraged",
-   "The Fast and the Furious",
-   "movie"
+   "The Fast and the Furious"
   ],
   [
    "Steel Fellow",
-   "Iron Man",
-   "movie"
+   "Iron Man"
   ],
   [
    "Assignment Unfeasible",
-   "Mission: Impossible",
-   "movie"
+   "Mission: Impossible"
+  ],
+  [
+   "Downpour Fellow",
+   "Rain Man"
+  ],
+  [
+   "Sword Sprinter",
+   "Blade Runner"
+  ],
+  [
+   "The Communal Web",
+   "The Social Network"
+  ],
+  [
+   "Plunderers of the Vanished Chest",
+   "Raiders of the Lost Ark"
+  ],
+  [
+   "The Dominion Retaliates",
+   "The Empire Strikes Back"
+  ],
+  [
+   "Filthy Waltzing",
+   "Dirty Dancing"
+  ],
+  [
+   "Dusk Avenue",
+   "Sunset Boulevard"
+  ],
+  [
+   "Complete Steel Blazer",
+   "Full Metal Jacket"
+  ],
+  [
+   "Cycle Robbers",
+   "Bicycle Thieves"
+  ],
+  [
+   "It Is a Marvelous Existence",
+   "It’s a Wonderful Life"
+  ],
+  [
+   "Everlasting Sunlight of the Immaculate Brain",
+   "Eternal Sunshine of the Spotless Mind"
+  ],
+  [
+   "No Nation for Elderly Fellows",
+   "No Country for Old Men"
+  ],
+  [
+   "Contemptible Me",
+   "Despicable Me"
+  ],
+  [
+   "The Decent, the Wicked and the Hideous",
+   "The Good, the Bad and the Ugly"
+  ],
+  [
+   "A Handful of Bucks",
+   "A Fistful of Dollars"
+  ],
+  [
+   "For Some Bucks Extra",
+   "For a Few Dollars More"
+  ],
+  [
+   "Lofty Midday",
+   "High Noon"
+  ],
+  [
+   "The Morning Meal Society",
+   "The Breakfast Club"
+  ],
+  [
+   "Deceased Fellow Strolling",
+   "Dead Man Walking"
+  ],
+  [
+   "Fellows in Ebony",
+   "Men in Black"
+  ],
+  [
+   "Freedom Holiday",
+   "Independence Day"
+  ],
+  [
+   "The Martial-Arts Youngster",
+   "The Karate Kid"
+  ],
+  [
+   "Remain Beside Me",
+   "Stand by Me"
+  ],
+  [
+   "The Incorrect Fellow",
+   "The Wrong Man"
+  ],
+  [
+   "Defenders of the Milky Way",
+   "Guardians of the Galaxy"
+  ],
+  [
+   "The Rainforest Tome",
+   "The Jungle Book"
+  ],
+  [
+   "Woman and the Vagabond",
+   "Lady and the Tramp"
+  ],
+  [
+   "The Petite Sea Maiden",
+   "The Little Mermaid"
+  ],
+  [
+   "Glacial Epoch",
+   "Ice Age"
+  ],
+  [
+   "Ebony Falcon Falling",
+   "Black Hawk Down"
+  ],
+  [
+   "The Noise of Melody",
+   "The Sound of Music"
+  ],
+  [
+   "Near Meetings of the Tertiary Variety",
+   "Close Encounters of the Third Kind"
+  ],
+  [
+   "Doomsday Immediately",
+   "Apocalypse Now"
+  ],
+  [
+   "The Grand Tyrant",
+   "The Great Dictator"
+  ],
+  [
+   "Urban Beams",
+   "City Lights"
+  ],
+  [
+   "At the Harbor Edge",
+   "On the Waterfront"
+  ],
+  [
+   "A Tram Called Longing",
+   "A Streetcar Named Desire"
+  ],
+  [
+   "Insurgent Lacking a Reason",
+   "Rebel Without a Cause"
+  ],
+  [
+   "Deadly Allure",
+   "Fatal Attraction"
+  ],
+  [
+   "Elementary Impulse",
+   "Basic Instinct"
+  ],
+  [
+   "Risky Connections",
+   "Dangerous Liaisons"
+  ],
+  [
+   "Some Decent Fellows",
+   "A Few Good Men"
+  ],
+  [
+   "The Company",
+   "The Firm"
+  ],
+  [
+   "The Customary Accused",
+   "The Usual Suspects"
+  ],
+  [
+   "Genuine Falsehoods",
+   "True Lies"
+  ],
+  [
+   "Complete Remembrance",
+   "Total Recall"
+  ],
+  [
+   "Azure Velour",
+   "Blue Velvet"
+  ],
+  [
+   "Lovely in Rose",
+   "Pretty in Pink"
+  ],
+  [
+   "Scarlet Wave",
+   "Crimson Tide"
+  ],
+  [
+   "Emerald Volume",
+   "Green Book"
+  ],
+  [
+   "The Keyboardist",
+   "The Pianist"
+  ],
+  [
+   "Victims of Conflict",
+   "Casualties of War"
+  ],
+  [
+   "Trails of Honor",
+   "Paths of Glory"
+  ],
+  [
+   "A Span Excessively Remote",
+   "A Bridge Too Far"
+  ],
+  [
+   "Waterfowl Broth",
+   "Duck Soup"
+  ],
+  [
+   "The Nude Firearm",
+   "The Naked Gun"
+  ],
+  [
+   "Constabulary Institute",
+   "Police Academy"
+  ],
+  [
+   "Seize Me If You Are Able",
+   "Catch Me If You Can"
+  ],
+  [
+   "The Vanished Planet",
+   "The Lost World"
+  ],
+  [
+   "The Final Monarch",
+   "The Last Emperor"
+  ],
+  [
+   "The Final Film Screening",
+   "The Last Picture Show"
+  ],
+  [
+   "Nasty Avenues",
+   "Mean Streets"
+  ],
+  [
+   "Vanished Motorway",
+   "Lost Highway"
+  ],
+  [
+   "Fatality Resistant",
+   "Death Proof"
+  ],
+  [
+   "The Despicable Octet",
+   "The Hateful Eight"
+  ],
+  [
+   "Captives",
+   "Prisoners"
+  ],
+  [
+   "Odder Than Fabrication",
+   "Stranger than Fiction"
+  ],
+  [
+   "Deceased Tranquility",
+   "Dead Calm"
+  ]
+ ],
+ "synbooks": [
+  [
+   "Master of the Insects",
+   "Lord of the Flies"
+  ],
+  [
+   "Conflict and Tranquility",
+   "War and Peace"
+  ],
+  [
+   "Of Rodents and Humans",
+   "Of Mice and Men"
+  ],
+  [
+   "Haughtiness and Bias",
+   "Pride and Prejudice"
+  ],
+  [
+   "The Elderly Fellow and the Ocean",
+   "The Old Man and the Sea"
+  ],
+  [
+   "Beast Ranch",
+   "Animal Farm"
+  ],
+  [
+   "The Tiny Monarch",
+   "The Little Prince"
+  ],
+  [
+   "The Temporal Device",
+   "The Time Machine"
+  ],
+  [
+   "Grand Anticipations",
+   "Great Expectations"
+  ],
+  [
+   "Offence and Penalty",
+   "Crime and Punishment"
+  ],
+  [
+   "Gusty Hilltops",
+   "Wuthering Heights"
+  ],
+  [
+   "Petite Ladies",
+   "Little Women"
+  ],
+  [
+   "The Berries of Rage",
+   "The Grapes of Wrath"
+  ],
+  [
+   "To Slay a Songbird",
+   "To Kill a Mockingbird"
+  ],
+  [
+   "Reason and Sentimentality",
+   "Sense and Sensibility"
+  ],
+  [
+   "Core of Gloom",
+   "Heart of Darkness"
+  ],
+  [
+   "The Star Likewise Ascends",
+   "The Sun Also Rises"
+  ],
+  [
+   "A Story of Twin Metropolises",
+   "A Tale of Two Cities"
+  ],
+  [
+   "Conflict of the Planets",
+   "War of the Worlds"
+  ],
+  [
+   "Voyage to the Core of the Globe",
+   "Journey to the Center of the Earth"
+  ],
+  [
+   "The Famine Contests",
+   "The Hunger Games"
   ],
   [
    "Hoard Isle",
-   "Treasure Island",
-   "book"
+   "Treasure Island"
   ],
   [
    "The Pestilence",
-   "The Plague",
-   "book"
+   "The Plague"
   ],
   [
    "The Outsider",
-   "The Stranger",
-   "book"
+   "The Stranger"
   ],
   [
    "The Transformation",
-   "The Metamorphosis",
-   "book"
+   "The Metamorphosis"
   ],
   [
    "A Goodbye to Weapons",
-   "A Farewell to Arms",
-   "book"
+   "A Farewell to Arms"
   ],
   [
    "Dads and Lads",
-   "Fathers and Sons",
-   "book"
+   "Fathers and Sons"
   ],
   [
    "The Enchanted Peak",
-   "The Magic Mountain",
-   "book"
+   "The Magic Mountain"
   ],
   [
    "The Fool",
-   "The Idiot",
-   "book"
+   "The Idiot"
   ],
   [
    "The Crimson Epistle",
-   "The Scarlet Letter",
-   "book"
+   "The Scarlet Letter"
   ],
   [
    "The Summons of the Untamed",
-   "The Call of the Wild",
-   "book"
+   "The Call of the Wild"
   ],
   [
    "Pale Tusk",
-   "White Fang",
-   "book"
+   "White Fang"
   ],
   [
    "Conceit Carnival",
-   "Vanity Fair",
-   "book"
+   "Vanity Fair"
   ],
   [
    "Distant from the Frenzied Throng",
-   "Far from the Madding Crowd",
-   "book"
+   "Far from the Madding Crowd"
   ],
   [
    "The Leftovers of the Daytime",
-   "The Remains of the Day",
-   "book"
+   "The Remains of the Day"
   ],
   [
    "Never Release Me",
-   "Never Let Me Go",
-   "book"
+   "Never Let Me Go"
   ],
   [
    "The Noise and the Rage",
-   "The Sound and the Fury",
-   "book"
+   "The Sound and the Fury"
+  ],
+  [
+   "Master of the Bands",
+   "The Lord of the Rings"
+  ],
+  [
+   "Bold Fresh Realm",
+   "Brave New World"
+  ],
+  [
+   "The Grabber in the Grain",
+   "The Catcher in the Rye"
+  ],
+  [
+   "Difficult Periods",
+   "Hard Times"
+  ],
+  [
+   "Dreary Home",
+   "Bleak House"
+  ],
+  [
+   "Our Shared Companion",
+   "Our Mutual Friend"
+  ],
+  [
+   "A Yuletide Song",
+   "A Christmas Carol"
+  ],
+  [
+   "The Comeback of the Local",
+   "The Return of the Native"
+  ],
+  [
+   "Beneath the Verdant Timber",
+   "Under the Greenwood Tree"
+  ],
+  [
+   "The Covert Operative",
+   "The Secret Agent"
+  ],
+  [
+   "A Chamber with a Vista",
+   "A Room with a View"
+  ],
+  [
+   "Offspring and Paramours",
+   "Sons and Lovers"
+  ],
+  [
+   "Ladies in Passion",
+   "Women in Love"
+  ],
+  [
+   "Toward the Beacon",
+   "To the Lighthouse"
+  ],
+  [
+   "The Big Cat, the Sorceress and the Closet",
+   "The Lion, the Witch and the Wardrobe"
+  ],
+  [
+   "A Crinkle in Eternity",
+   "A Wrinkle in Time"
+  ],
+  [
+   "Frost Collision",
+   "Snow Crash"
+  ],
+  [
+   "The Highway",
+   "The Road"
+  ],
+  [
+   "All the Handsome Steeds",
+   "All the Pretty Horses"
+  ],
+  [
+   "Ebony Loveliness",
+   "Black Beauty"
+  ],
+  [
+   "The Breeze in the Osiers",
+   "The Wind in the Willows"
+  ],
+  [
+   "Across the Mirror",
+   "Through the Looking-Glass"
+  ],
+  [
+   "The Hidden Orchard",
+   "The Secret Garden"
+  ],
+  [
+   "Wan Blaze",
+   "Pale Fire"
+  ],
+  [
+   "The Lass on the Locomotive",
+   "The Girl on the Train"
+  ],
+  [
+   "The Lass with the Wyvern Inking",
+   "The Girl with the Dragon Tattoo"
+  ],
+  [
+   "Cherubs and Fiends",
+   "Angels & Demons"
+  ],
+  [
+   "An Analysis in Crimson",
+   "A Study in Scarlet"
+  ],
+  [
+   "The Large Slumber",
+   "The Big Sleep"
+  ],
+  [
+   "The Lengthy Farewell",
+   "The Long Goodbye"
+  ],
+  [
+   "Of Mortal Slavery",
+   "Of Human Bondage"
+  ],
+  [
+   "The Blade’s Rim",
+   "The Razor’s Edge"
+  ],
+  [
+   "Vanished Skyline",
+   "Lost Horizon"
+  ],
+  [
+   "A Fistful of Soil",
+   "A Handful of Dust"
+  ],
+  [
+   "Chilly Solace Ranch",
+   "Cold Comfort Farm"
+  ],
+  [
+   "The Flaw in Our Heavenly Bodies",
+   "The Fault in Our Stars"
+  ],
+  [
+   "Devour, Worship, Adore",
+   "Eat, Pray, Love"
+  ],
+  [
+   "The Volume Robber",
+   "The Book Thief"
+  ],
+  [
+   "A Contest of Royal Seats",
+   "A Game of Thrones"
+  ],
+  [
+   "The Title of the Breeze",
+   "The Name of the Wind"
+  ],
+  [
+   "Decent Portents",
+   "Good Omens"
+  ],
+  [
+   "Yankee Deities",
+   "American Gods"
+  ],
+  [
+   "The Cemetery Volume",
+   "The Graveyard Book"
+  ],
+  [
+   "The Eternal Conflict",
+   "The Forever War"
+  ],
+  [
+   "Spaceship Soldiers",
+   "Starship Troopers"
+  ],
+  [
+   "Outsider in an Odd Country",
+   "Stranger in a Strange Land"
+  ],
+  [
+   "Feline’s Crib",
+   "Cat’s Cradle"
+  ],
+  [
+   "Morning Meal of Victors",
+   "Breakfast of Champions"
+  ],
+  [
+   "Exceedingly Noisy and Unbelievably Near",
+   "Extremely Loud and Incredibly Close"
+  ],
+  [
+   "Lasting Affection",
+   "Enduring Love"
+  ],
+  [
+   "The Golden Wall Covering",
+   "The Yellow Wallpaper"
+  ],
+  [
+   "The Maidservant’s Narrative",
+   "The Handmaid’s Tale"
+  ],
+  [
+   "The Delight Fortune Society",
+   "The Joy Luck Club"
+  ],
+  [
+   "Into the Wilderness",
+   "Into the Wild"
+  ],
+  [
+   "Into Slender Atmosphere",
+   "Into Thin Air"
+  ],
+  [
+   "The Correct Material",
+   "The Right Stuff"
+  ],
+  [
+   "The Riches of Countries",
+   "The Wealth of Nations"
+  ],
+  [
+   "A Route to Hindustan",
+   "A Passage to India"
+  ],
+  [
+   "The Deity of Tiny Items",
+   "The God of Small Things"
+  ],
+  [
+   "Weep, the Cherished Nation",
+   "Cry, the Beloved Country"
+  ],
+  [
+   "Part of a Golden Sun",
+   "Half of a Yellow Sun"
+  ],
+  [
+   "The British Invalid",
+   "The English Patient"
+  ],
+  [
+   "Solitary Pigeon",
+   "Lonesome Dove"
+  ]
+ ],
+ "synsongs": [
+  [
+   "Golden Underwater Vessel",
+   "Yellow Submarine"
+  ],
+  [
+   "Waltzing in the Gloom",
+   "Dancing in the Dark"
+  ],
+  [
+   "Violet Downpour",
+   "Purple Rain"
+  ],
+  [
+   "Haze on the Lake",
+   "Smoke on the Water"
+  ],
+  [
+   "Motorway to Inferno",
+   "Highway to Hell"
+  ],
+  [
+   "Returned in Ebony",
+   "Back in Black"
+  ],
+  [
+   "Waltzing Empress",
+   "Dancing Queen"
+  ],
+  [
+   "Tumbling in the Abyss",
+   "Rolling in the Deep"
+  ],
+  [
+   "Steps to Paradise",
+   "Stairway to Heaven"
+  ],
+  [
+   "I Shall Endure",
+   "I Will Survive"
+  ],
+  [
+   "Compassion for the Fiend",
+   "Sympathy for the Devil"
+  ],
+  [
+   "Horsemen in the Tempest",
+   "Riders on the Storm"
+  ],
+  [
+   "Snugly Insensible",
+   "Comfortably Numb"
+  ],
+  [
+   "We Are the Victors",
+   "We Are the Champions"
+  ],
+  [
+   "Dazzling Beams",
+   "Blinding Lights"
+  ],
+  [
+   "Wicked Fellow",
+   "Bad Guy"
+  ],
+  [
+   "Cosmos Peculiarity",
+   "Space Oddity"
+  ],
+  [
+   "Woman in Scarlet",
+   "Lady in Red"
   ],
   [
    "Gusting in the Breeze",
-   "Blowin’ in the Wind",
-   "song"
+   "Blowin’ in the Wind"
   ],
   [
    "Violet Mist",
-   "Purple Haze",
-   "song"
+   "Purple Haze"
   ],
   [
    "Parasol",
-   "Umbrella",
-   "song"
+   "Umbrella"
   ],
   [
    "Poisonous",
-   "Toxic",
-   "song"
+   "Toxic"
   ],
   [
    "Joyful",
-   "Happy",
-   "song"
+   "Happy"
   ],
   [
    "Contentment",
-   "Satisfaction",
-   "song"
+   "Satisfaction"
   ],
   [
    "Murderous Empress",
-   "Killer Queen",
-   "song"
+   "Killer Queen"
   ],
   [
    "Sorrow Inn",
-   "Heartbreak Hotel",
-   "song"
+   "Heartbreak Hotel"
   ],
   [
    "Suave Felon",
-   "Smooth Criminal",
-   "song"
+   "Smooth Criminal"
   ],
   [
    "Grand Spheres of Flame",
-   "Great Balls of Fire",
-   "song"
+   "Great Balls of Fire"
   ],
   [
    "Teardrops in Paradise",
-   "Tears in Heaven",
-   "song"
+   "Tears in Heaven"
   ],
   [
    "Insane in Adoration",
-   "Crazy in Love",
-   "song"
+   "Crazy in Love"
   ],
   [
    "Fellow in the Looking Glass",
-   "Man in the Mirror",
-   "song"
+   "Man in the Mirror"
+  ],
+  [
+   "Ignite My Flame",
+   "Light My Fire"
+  ],
+  [
+   "Give Me Refuge",
+   "Gimme Shelter"
+  ],
+  [
+   "Someone to Adore",
+   "Somebody to Love"
+  ],
+  [
+   "Gaze of the Striped Feline",
+   "Eye of the Tiger"
+  ],
+  [
+   "Cash Cash Cash",
+   "Money, Money, Money"
+  ],
+  [
+   "Gamble on Me",
+   "Take a Chance on Me"
+  ],
+  [
+   "Daub It Ebony",
+   "Paint It Black"
+  ],
+  [
+   "Here Arrives the Daystar",
+   "Here Comes the Sun"
+  ],
+  [
+   "Greetings Farewell",
+   "Hello Goodbye"
+  ],
+  [
+   "A Tough Day’s Evening",
+   "A Hard Day’s Night"
+  ],
+  [
+   "Spin and Yell",
+   "Twist and Shout"
+  ],
+  [
+   "Everything You Require Is Affection",
+   "All You Need Is Love"
+  ],
+  [
+   "Liberated Fowl",
+   "Free Bird"
+  ],
+  [
+   "One More Block in the Partition",
+   "Another Brick in the Wall"
+  ],
+  [
+   "Solely the Solitary",
+   "Only the Lonely"
+  ],
+  [
+   "Azure Chamois Boots",
+   "Blue Suede Shoes"
+  ],
+  [
+   "Distrustful Thoughts",
+   "Suspicious Minds"
+  ],
+  [
+   "Adore Me Gently",
+   "Love Me Tender"
+  ],
+  [
+   "Decent Oscillations",
+   "Good Vibrations"
+  ],
+  [
+   "Deity Alone Is Aware",
+   "God Only Knows"
+  ],
+  [
+   "Akin to a Tumbling Pebble",
+   "Like a Rolling Stone"
+  ],
+  [
+   "The Eras They Are Altering",
+   "The Times They Are a-Changin’"
+  ],
+  [
+   "Typhoon",
+   "Hurricane"
+  ],
+  [
+   "Rumble Highway",
+   "Thunder Road"
+  ],
+  [
+   "Is She Not Charming",
+   "Isn’t She Lovely"
+  ],
+  [
+   "Loftier Terrain",
+   "Higher Ground"
+  ],
+  [
+   "What a Marvelous Planet",
+   "What a Wonderful World"
+  ],
+  [
+   "Lunar Stream",
+   "Moon River"
+  ],
+  [
+   "Soar Me to the Satellite",
+   "Fly Me to the Moon"
+  ],
+  [
+   "My Path",
+   "My Way"
+  ],
+  [
+   "Beneath Stress",
+   "Under Pressure"
+  ],
+  [
+   "Candied Reveries",
+   "Sweet Dreams"
+  ],
+  [
+   "Each Inhalation You Draw",
+   "Every Breath You Take"
+  ],
+  [
+   "Note in a Flask",
+   "Message in a Bottle"
+  ],
+  [
+   "Alterations",
+   "Changes"
+  ],
+  [
+   "Reeks Akin to Adolescent Soul",
+   "Smells Like Teen Spirit"
+  ],
+  [
+   "Arrive as You Exist",
+   "Come as You Are"
+  ],
+  [
+   "Fate Constabulary",
+   "Karma Police"
+  ],
+  [
+   "Zero Shocks",
+   "No Surprises"
+  ],
+  [
+   "Suspicious Robot",
+   "Paranoid Android"
+  ],
+  [
+   "Never Glance Behind in Fury",
+   "Don’t Look Back in Anger"
+  ],
+  [
+   "Mend You",
+   "Fix You"
+  ],
+  [
+   "Timepieces",
+   "Clocks"
+  ],
+  [
+   "Akin to an Entreaty",
+   "Like a Prayer"
+  ],
+  [
+   "Worldly Lass",
+   "Material Girl"
+  ],
+  [
+   "Unwed Ladies",
+   "Single Ladies"
+  ],
+  [
+   "Allow It to Flurry",
+   "Let It Snow"
+  ],
+  [
+   "Snowy Yuletide",
+   "White Christmas"
+  ],
+  [
+   "Tinkling Chimes",
+   "Jingle Bells"
+  ],
+  [
+   "Quiet Evening",
+   "Silent Night"
+  ],
+  [
+   "Delight to the Planet",
+   "Joy to the World"
+  ],
+  [
+   "Astonishing Favor",
+   "Amazing Grace"
+  ],
+  [
+   "Dawn Has Cracked",
+   "Morning Has Broken"
+  ],
+  [
+   "Berry Pastures Perpetually",
+   "Strawberry Fields Forever"
+  ],
+  [
+   "Remaining Living",
+   "Stayin’ Alive"
+  ],
+  [
+   "Evening Delirium",
+   "Night Fever"
+  ],
+  [
+   "Beyond a Lady",
+   "More Than a Woman"
+  ],
+  [
+   "How Profound Is Your Affection",
+   "How Deep Is Your Love"
+  ],
+  [
+   "Recollection",
+   "Memory"
+  ],
+  [
+   "Wicked Affair",
+   "Bad Romance"
+  ],
+  [
+   "Gambling Countenance",
+   "Poker Face"
+  ],
+  [
+   "Pursuing Automobiles",
+   "Chasing Cars"
+  ],
+  [
+   "Insane Planet",
+   "Mad World"
+  ],
+  [
+   "All Desire to Govern the Planet",
+   "Everybody Wants to Rule the World"
+  ],
+  [
+   "Never Cease Trusting",
+   "Don’t Stop Believin’"
+  ],
+  [
+   "Complete Obscuring of the Soul",
+   "Total Eclipse of the Heart"
+  ],
+  [
+   "Lasses Merely Desire Enjoyment",
+   "Girls Just Want to Have Fun"
+  ],
+  [
+   "Reckless Murmur",
+   "Careless Whisper"
+  ],
+  [
+   "Final Yuletide",
+   "Last Christmas"
   ]
  ],
  "words": [
@@ -2215,5 +2919,117 @@
   "lucid",
   "procrastinator",
   "wistful"
- ]
+ ],
+ "decoys": {
+  "a": [
+   "arboreal",
+   "aquatic",
+   "amphibious"
+  ],
+  "b": [
+   "bucolic",
+   "bipartisan",
+   "botanical"
+  ],
+  "c": [
+   "cavernous",
+   "cerebral",
+   "corporeal"
+  ],
+  "d": [
+   "dormant",
+   "diurnal",
+   "dexterous"
+  ],
+  "e": [
+   "equine",
+   "edible",
+   "eastern"
+  ],
+  "f": [
+   "feline",
+   "fluvial",
+   "fibrous"
+  ],
+  "g": [
+   "granular",
+   "gaseous",
+   "gustatory"
+  ],
+  "h": [
+   "herbal",
+   "hydraulic",
+   "hexagonal"
+  ],
+  "i": [
+   "insular",
+   "inaudible",
+   "inanimate"
+  ],
+  "j": [
+   "jagged",
+   "juvenile",
+   "judicial"
+  ],
+  "l": [
+   "lunar",
+   "lateral",
+   "lactic"
+  ],
+  "m": [
+   "marine",
+   "mural",
+   "metallic"
+  ],
+  "n": [
+   "nocturnal",
+   "nautical",
+   "nasal"
+  ],
+  "o": [
+   "oval",
+   "oral",
+   "optical"
+  ],
+  "p": [
+   "polar",
+   "porous",
+   "pastoral"
+  ],
+  "r": [
+   "radial",
+   "rectangular",
+   "retinal"
+  ],
+  "s": [
+   "solar",
+   "spiral",
+   "sonic"
+  ],
+  "t": [
+   "tidal",
+   "thermal",
+   "tropical"
+  ],
+  "u": [
+   "urban",
+   "ultraviolet",
+   "uniform"
+  ],
+  "v": [
+   "vernal",
+   "visual",
+   "vascular"
+  ],
+  "w": [
+   "woolen",
+   "wooden",
+   "weekly"
+  ],
+  "z": [
+   "zonal",
+   "zoological",
+   "zigzag"
+  ]
+ }
 }
