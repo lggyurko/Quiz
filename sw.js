@@ -1,5 +1,5 @@
 // Offline support: try the network first (so edits show up at once), fall back to the saved copy.
-const C="quiz-v1",FILES=["./","index.html","data.json"];
+const C="quiz-v2",FILES=["./","index.html","data.json"];
 self.addEventListener("install",e=>{
  e.waitUntil(caches.open(C).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:"reload"})))));
  self.skipWaiting();
@@ -11,7 +11,7 @@ self.addEventListener("fetch",e=>{
  const r=e.request;
  if(r.method!=="GET"||new URL(r.url).origin!==location.origin)return;
  e.respondWith(
-  fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res})
+  fetch(r,{cache:"no-cache"}).then(res=>{if(res.ok){const cp=res.clone();caches.open(C).then(c=>c.put(r,cp))}return res})
   .catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match("index.html")))
  );
 });
