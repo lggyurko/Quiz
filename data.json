@@ -2411,6 +2411,810 @@
    "Last Christmas"
   ]
  ],
+ "anim": [
+  [
+   "My Neighbor Totoro",
+   "Ghibli, 1988"
+  ],
+  [
+   "Princess Mononoke",
+   "Ghibli, 1997"
+  ],
+  [
+   "Howl’s Moving Castle",
+   "Ghibli, 2004"
+  ],
+  [
+   "Kiki’s Delivery Service",
+   "Ghibli, 1989"
+  ],
+  [
+   "Castle in the Sky",
+   "Ghibli, 1986"
+  ],
+  [
+   "Porco Rosso",
+   "Ghibli, 1992"
+  ],
+  [
+   "Grave of the Fireflies",
+   "Ghibli, 1988"
+  ],
+  [
+   "Ghost in the Shell",
+   "Oshii, 1995"
+  ],
+  [
+   "Your Name",
+   "Shinkai, 2016"
+  ],
+  [
+   "Weathering with You",
+   "Shinkai, 2019"
+  ],
+  [
+   "A Silent Voice",
+   "Kyoto Animation, 2016"
+  ],
+  [
+   "Perfect Blue",
+   "Kon, 1997"
+  ],
+  [
+   "Paprika",
+   "Kon, 2006"
+  ],
+  [
+   "Summer Wars",
+   "Hosoda, 2009"
+  ],
+  [
+   "Wolf Children",
+   "Hosoda, 2012"
+  ],
+  [
+   "The Boy and the Heron",
+   "Ghibli, 2023"
+  ],
+  [
+   "The Wind Rises",
+   "Ghibli, 2013"
+  ],
+  [
+   "Nausicaa of the Valley of the Wind",
+   "Ghibli, 1984"
+  ],
+  [
+   "Whisper of the Heart",
+   "Ghibli, 1995"
+  ],
+  [
+   "Pom Poko",
+   "Ghibli, 1994"
+  ],
+  [
+   "The Cat Returns",
+   "Ghibli, 2002"
+  ],
+  [
+   "Snow White and the Seven Dwarfs",
+   "Disney, 1937"
+  ],
+  [
+   "Pinocchio",
+   "Disney, 1940"
+  ],
+  [
+   "Fantasia",
+   "Disney, 1940"
+  ],
+  [
+   "Cinderella",
+   "Disney, 1950"
+  ],
+  [
+   "Alice in Wonderland",
+   "Disney, 1951"
+  ],
+  [
+   "Peter Pan",
+   "Disney, 1953"
+  ],
+  [
+   "Lady and the Tramp",
+   "Disney, 1955"
+  ],
+  [
+   "Sleeping Beauty",
+   "Disney, 1959"
+  ],
+  [
+   "The Sword in the Stone",
+   "Disney, 1963"
+  ],
+  [
+   "The Jungle Book",
+   "Disney, 1967"
+  ],
+  [
+   "The Aristocats",
+   "Disney, 1970"
+  ],
+  [
+   "Robin Hood",
+   "Disney, 1973"
+  ],
+  [
+   "The Fox and the Hound",
+   "Disney, 1981"
+  ],
+  [
+   "The Great Mouse Detective",
+   "Disney, 1986"
+  ],
+  [
+   "The Little Mermaid",
+   "Disney, 1989"
+  ],
+  [
+   "Aladdin",
+   "Disney, 1992"
+  ],
+  [
+   "Pocahontas",
+   "Disney, 1995"
+  ],
+  [
+   "The Hunchback of Notre Dame",
+   "Disney, 1996"
+  ],
+  [
+   "Hercules",
+   "Disney, 1997"
+  ],
+  [
+   "Tarzan",
+   "Disney, 1999"
+  ],
+  [
+   "Lilo & Stitch",
+   "Disney, 2002"
+  ],
+  [
+   "Tangled",
+   "Disney, 2010"
+  ],
+  [
+   "Frozen",
+   "Disney, 2013"
+  ],
+  [
+   "Zootopia",
+   "Disney, 2016"
+  ],
+  [
+   "Encanto",
+   "Disney, 2021"
+  ],
+  [
+   "Wreck-It Ralph",
+   "Disney, 2012"
+  ],
+  [
+   "Finding Nemo",
+   "Pixar, 2003"
+  ],
+  [
+   "The Incredibles",
+   "Pixar, 2004"
+  ],
+  [
+   "Monsters, Inc.",
+   "Pixar, 2001"
+  ],
+  [
+   "Ratatouille",
+   "Pixar, 2007"
+  ],
+  [
+   "Inside Out",
+   "Pixar, 2015"
+  ],
+  [
+   "A Bug’s Life",
+   "Pixar, 1998"
+  ],
+  [
+   "Finding Dory",
+   "Pixar, 2016"
+  ],
+  [
+   "Turning Red",
+   "Pixar, 2022"
+  ],
+  [
+   "The Good Dinosaur",
+   "Pixar, 2015"
+  ],
+  [
+   "Shrek",
+   "DreamWorks, 2001"
+  ],
+  [
+   "Madagascar",
+   "DreamWorks, 2005"
+  ],
+  [
+   "Kung Fu Panda",
+   "DreamWorks, 2008"
+  ],
+  [
+   "How to Train Your Dragon",
+   "DreamWorks, 2010"
+  ],
+  [
+   "The Prince of Egypt",
+   "DreamWorks, 1998"
+  ],
+  [
+   "Chicken Run",
+   "Aardman, 2000"
+  ],
+  [
+   "Shark Tale",
+   "DreamWorks, 2004"
+  ],
+  [
+   "Megamind",
+   "DreamWorks, 2010"
+  ],
+  [
+   "Over the Hedge",
+   "DreamWorks, 2006"
+  ],
+  [
+   "The Croods",
+   "DreamWorks, 2013"
+  ],
+  [
+   "Trolls",
+   "DreamWorks, 2016"
+  ],
+  [
+   "The Boss Baby",
+   "DreamWorks, 2017"
+  ],
+  [
+   "Despicable Me",
+   "Illumination, 2010"
+  ],
+  [
+   "Minions",
+   "Illumination, 2015"
+  ],
+  [
+   "The Secret Life of Pets",
+   "Illumination, 2016"
+  ],
+  [
+   "The Lorax",
+   "Illumination, 2012"
+  ],
+  [
+   "Hotel Transylvania",
+   "Sony, 2012"
+  ],
+  [
+   "Cloudy with a Chance of Meatballs",
+   "Sony, 2009"
+  ],
+  [
+   "Happy Feet",
+   "Warner Bros., 2006"
+  ],
+  [
+   "Ice Age",
+   "Blue Sky, 2002"
+  ],
+  [
+   "Robots",
+   "Blue Sky, 2005"
+  ],
+  [
+   "Coraline",
+   "Laika, 2009"
+  ],
+  [
+   "The Nightmare Before Christmas",
+   "Selick, 1993"
+  ],
+  [
+   "Corpse Bride",
+   "Burton, 2005"
+  ],
+  [
+   "ParaNorman",
+   "Laika, 2012"
+  ],
+  [
+   "Kubo and the Two Strings",
+   "Laika, 2016"
+  ],
+  [
+   "The Iron Giant",
+   "Warner Bros., 1999"
+  ],
+  [
+   "Anastasia",
+   "Fox, 1997"
+  ],
+  [
+   "The Land Before Time",
+   "Bluth, 1988"
+  ],
+  [
+   "An American Tail",
+   "Bluth, 1986"
+  ],
+  [
+   "The Secret of NIMH",
+   "Bluth, 1982"
+  ],
+  [
+   "Watership Down",
+   "Rosen, 1978"
+  ],
+  [
+   "Balto",
+   "Amblimation, 1995"
+  ],
+  [
+   "Fantastic Mr Fox",
+   "Anderson, 2009"
+  ],
+  [
+   "Isle of Dogs",
+   "Anderson, 2018"
+  ],
+  [
+   "The Lego Movie",
+   "Warner Bros., 2014"
+  ],
+  [
+   "Mary Poppins",
+   "Disney, 1964"
+  ],
+  [
+   "Willy Wonka and the Chocolate Factory",
+   "Stuart, 1971"
+  ],
+  [
+   "Chitty Chitty Bang Bang",
+   "Hughes, 1968"
+  ],
+  [
+   "The NeverEnding Story",
+   "Petersen, 1984"
+  ],
+  [
+   "Labyrinth",
+   "Henson, 1986"
+  ],
+  [
+   "The Princess Bride",
+   "Reiner, 1987"
+  ],
+  [
+   "Matilda",
+   "DeVito, 1996"
+  ],
+  [
+   "Paddington",
+   "King, 2014"
+  ]
+ ],
+ "synanim": [
+  [
+   "Beasts Incorporated",
+   "Monsters, Inc."
+  ],
+  [
+   "An Insect’s Existence",
+   "A Bug’s Life"
+  ],
+  [
+   "The Decent Prehistoric Reptile",
+   "The Good Dinosaur"
+  ],
+  [
+   "Martial Arts Bamboo Bear",
+   "Kung Fu Panda"
+  ],
+  [
+   "How to Tame Your Wyvern",
+   "How to Train Your Dragon"
+  ],
+  [
+   "Hen Sprint",
+   "Chicken Run"
+  ],
+  [
+   "Predatory Fish Story",
+   "Shark Tale"
+  ],
+  [
+   "Above the Shrubbery",
+   "Over the Hedge"
+  ],
+  [
+   "The Chief Infant",
+   "The Boss Baby"
+  ],
+  [
+   "The Hidden Existence of Companion Animals",
+   "The Secret Life of Pets"
+  ],
+  [
+   "Joyful Toes",
+   "Happy Feet"
+  ],
+  [
+   "The Steel Colossus",
+   "The Iron Giant"
+  ],
+  [
+   "The Terrain Prior to Eras",
+   "The Land Before Time"
+  ],
+  [
+   "The Bad Dream Prior to Yuletide",
+   "The Nightmare Before Christmas"
+  ],
+  [
+   "Cadaver Fiancée",
+   "Corpse Bride"
+  ],
+  [
+   "Island of Hounds",
+   "Isle of Dogs"
+  ],
+  [
+   "The Endless Tale",
+   "The NeverEnding Story"
+  ],
+  [
+   "Becoming Scarlet",
+   "Turning Red"
+  ],
+  [
+   "The Monarch’s Fresh Rhythm",
+   "The Emperor’s New Groove"
+  ],
+  [
+   "The Noble Felines",
+   "The Aristocats"
+  ],
+  [
+   "The Vixen and the Canine",
+   "The Fox and the Hound"
+  ],
+  [
+   "The Grand Rodent Sleuth",
+   "The Great Mouse Detective"
+  ],
+  [
+   "The Blade in the Rock",
+   "The Sword in the Stone"
+  ],
+  [
+   "Knotted",
+   "Tangled"
+  ],
+  [
+   "The Feline in the Cap",
+   "The Cat in the Hat"
+  ],
+  [
+   "Where the Untamed Beasts Dwell",
+   "Where the Wild Things Are"
+  ],
+  [
+   "Fortress in the Heavens",
+   "Castle in the Sky"
+  ],
+  [
+   "Tomb of the Glowworms",
+   "Grave of the Fireflies"
+  ],
+  [
+   "Your Title",
+   "Your Name"
+  ],
+  [
+   "A Quiet Tone",
+   "A Silent Voice"
+  ],
+  [
+   "Lupine Kids",
+   "Wolf Children"
+  ],
+  [
+   "Warm-Season Battles",
+   "Summer Wars"
+  ],
+  [
+   "The Breeze Ascends",
+   "The Wind Rises"
+  ],
+  [
+   "The Lad and the Egret",
+   "The Boy and the Heron"
+  ],
+  [
+   "Spirit in the Casing",
+   "Ghost in the Shell"
+  ],
+  [
+   "Flawless Azure",
+   "Perfect Blue"
+  ],
+  [
+   "Murmur of the Soul",
+   "Whisper of the Heart"
+  ],
+  [
+   "The Lass Who Jumped Through Ages",
+   "The Girl Who Leapt Through Time"
+  ],
+  [
+   "The Guardian Snare",
+   "The Parent Trap"
+  ],
+  [
+   "Sweetheart, I Reduced the Children",
+   "Honey, I Shrunk the Kids"
+  ],
+  [
+   "Marvelous Creatures",
+   "Fantastic Beasts"
+  ],
+  [
+   "Assault on Giants",
+   "Attack on Titan"
+  ],
+  [
+   "Mortality Memo",
+   "Death Note"
+  ],
+  [
+   "Single Fragment",
+   "One Piece"
+  ],
+  [
+   "Wyvern Sphere",
+   "Dragon Ball"
+  ],
+  [
+   "Mariner Satellite",
+   "Sailor Moon"
+  ],
+  [
+   "Fiend Killer",
+   "Demon Slayer"
+  ],
+  [
+   "Produce Hamper",
+   "Fruits Basket"
+  ],
+  [
+   "Ebony Shamrock",
+   "Black Clover"
+  ],
+  [
+   "Crazy Melodies",
+   "Looney Tunes"
+  ],
+  [
+   "Escapade Hour",
+   "Adventure Time"
+  ],
+  [
+   "The Enchanted Academy Coach",
+   "The Magic School Bus"
+  ],
+  [
+   "My Tiny Horse",
+   "My Little Pony"
+  ],
+  [
+   "The Noblewoman and the Toad",
+   "The Princess and the Frog"
+  ],
+  [
+   "Sibling Grizzly",
+   "Brother Bear"
+  ],
+  [
+   "Residence on the Prairie",
+   "Home on the Range"
+  ],
+  [
+   "Beasts College",
+   "Monsters University"
+  ],
+  [
+   "Tomcat in Footwear",
+   "Puss in Boots"
+  ],
+  [
+   "Ascent of the Protectors",
+   "Rise of the Guardians"
+  ],
+  [
+   "Beasts Versus Extraterrestrials",
+   "Monsters vs. Aliens"
+  ],
+  [
+   "Rinsed Off",
+   "Flushed Away"
+  ],
+  [
+   "Hunting Period",
+   "Open Season"
+  ],
+  [
+   "Marvel Garden",
+   "Wonder Park"
+  ],
+  [
+   "Agents in Costume",
+   "Spies in Disguise"
+  ],
+  [
+   "Peculiar Planet",
+   "Strange World"
+  ],
+  [
+   "A Silly Film",
+   "A Goofy Movie"
+  ],
+  [
+   "Felines Don’t Boogie",
+   "Cats Don’t Dance"
+  ],
+  [
+   "All Hounds Go to Paradise",
+   "All Dogs Go to Heaven"
+  ],
+  [
+   "The Courageous Tiny Bread Browner",
+   "The Brave Little Toaster"
+  ],
+  [
+   "Whitener",
+   "Bleach"
+  ],
+  [
+   "Spirit Devourer",
+   "Soul Eater"
+  ],
+  [
+   "Azure Demon-Hunter",
+   "Blue Exorcist"
+  ],
+  [
+   "Your Untruth in the Fourth Month",
+   "Your Lie in April"
+  ],
+  [
+   "The Frost Fellow",
+   "The Snowman"
+  ],
+  [
+   "Melody of the Ocean",
+   "Song of the Sea"
+  ],
+  [
+   "The Conjuror",
+   "The Illusionist"
+  ],
+  [
+   "The Crimson Tortoise",
+   "The Red Turtle"
+  ],
+  [
+   "Wondrous Globe",
+   "Fantastic Planet"
+  ],
+  [
+   "Rousing Existence",
+   "Waking Life"
+  ],
+  [
+   "The Orchard of Terms",
+   "The Garden of Words"
+  ],
+  [
+   "Vapor Lad",
+   "Steamboy"
+  ],
+  [
+   "Wandering Residence",
+   "Drifting Home"
+  ],
+  [
+   "The Feline Comes Back",
+   "The Cat Returns"
+  ],
+  [
+   "Sea Billows",
+   "Ocean Waves"
+  ],
+  [
+   "Merely Yesteryear",
+   "Only Yesterday"
+  ],
+  [
+   "Prehistoric Fellow",
+   "Early Man"
+  ],
+  [
+   "A Magnificent Outing",
+   "A Grand Day Out"
+  ],
+  [
+   "The Incorrect Pants",
+   "The Wrong Trousers"
+  ],
+  [
+   "The Frost Empress",
+   "The Snow Queen"
+  ],
+  [
+   "The Toad Heir",
+   "The Frog Prince"
+  ],
+  [
+   "The Spice-Cookie Fellow",
+   "The Gingerbread Man"
+  ],
+  [
+   "The Monarch’s Fresh Garments",
+   "The Emperor’s New Clothes"
+  ],
+  [
+   "Above the Satellite",
+   "Over the Moon"
+  ],
+  [
+   "The Untamed",
+   "The Wild"
+  ],
+  [
+   "March of the Flightless Birds",
+   "March of the Penguins"
+  ],
+  [
+   "Feathered Relocation",
+   "Winged Migration"
+  ],
+  [
+   "Soar Away Residence",
+   "Fly Away Home"
+  ],
+  [
+   "The Saviors",
+   "The Rescuers"
+  ],
+  [
+   "Hoard Globe",
+   "Treasure Planet"
+  ],
+  [
+   "The Ebony Kettle",
+   "The Black Cauldron"
+  ]
+ ],
  "words": [
   [
    "desultory",
