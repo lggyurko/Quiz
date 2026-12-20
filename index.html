@@ -69,7 +69,7 @@ function home(){
 }
 function next(){
  if(R.n>=5)return done();
- const it=pick();R.cur=it;R.h=false;R.used.add(it.id);R.n++;
+ const it=pick();R.cur=it;R.h=false;R.hc=0;R.used.add(it.id);R.n++;
  const lab={movies:"Movie title, vowels removed, no spaces",books:"Book title, vowels removed, no spaces",songs:"Song title, vowels removed, no spaces",synmovies:"Movie title in synonyms",synbooks:"Book title in synonyms",synsongs:"Song title in synonyms",anim:"Animated or children’s film, vowels removed, no spaces",synanim:"Animated or children’s film title in synonyms",words:"Word starting with “"+it.ans[0].toUpperCase()+"”"}[it.cat];
  const body=it.cat==="words"?'<p class="def">'+it.def+'</p>':'<p class="'+(it.cat.startsWith("syn")?"syn":"clue")+'">'+it.clue+'</p>';
  $("#v").innerHTML='<div class="card"><p class="lab">'+lab+'</p>'+body+'<input id="a" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer"><div class="row"><button id="chk">Check</button><button class="g" id="hint">Hint</button><button class="g" id="pass">Pass</button></div><div id="msg"></div><p class="prog">Challenge '+R.n+' of 5</p></div>';
@@ -86,7 +86,9 @@ function hint(){
   return;
  }
  const pat=it.ans.split(/\s+/).map(w=>w[0]+"_".repeat(w.length-1)).join("  ");
- $("#msg").textContent=pat+(it.info?"  ("+it.info+")":"");
+ R.hc++;
+ $("#msg").textContent=R.hc>1&&it.info?pat+"   ·   "+it.info:pat;
+ if(R.hc===1&&it.info)$("#hint").textContent="More hint";
 }
 function check(){
  if(match($("#a").value,R.cur.ans))settle(true);else $("#msg").textContent="Not quite. Try again, ask for a hint, or pass.";
@@ -95,7 +97,7 @@ function settle(good){
  const it=R.cur,s=S[it.id]||{box:1,due:0};s.seen=1;
  if(good){if(!R.h)s.box=Math.min(5,s.box+1);R.ok++}else{s.box=1;R.miss.push(it.ans)}
  s.due=Date.now()+GAP[s.box]*864e5;S[it.id]=s;save();
- const extra=it.cat==="words"?'<p>'+it.ex+'</p>':it.info?'<p>'+it.info+'</p>':'';
+ const extra=it.cat==="words"?'<p>'+it.ex+'</p>':it.info?'<p class="lab">'+it.info+'</p>':'';
  $("#v").innerHTML='<div class="card"><p class="ans '+(good?"good":"miss")+'">'+(good?"Correct: ":"Answer: ")+'<b>'+it.ans+'</b></p>'+extra+'<div class="row"><button id="nx">'+(R.n>=5?"See results":"Next")+'</button></div><p class="prog">Challenge '+R.n+' of 5</p></div>';
  $("#nx").onclick=next;
 }
