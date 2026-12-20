@@ -24,7 +24,7 @@ button.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .def{font:italic 20px/1.45 Georgia,serif;margin:0 0 18px}
 input{width:100%;font:inherit;padding:13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 .row{display:flex;gap:8px;margin-top:12px}.row button{flex:1}
-#msg{min-height:1.6em;margin:12px 0 0;color:var(--mute)}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.opt{flex:1 1 30%}
+#msg{min-height:1.6em;margin:12px 0 0;color:var(--mute)}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.opt{flex:1 1 30%}.mc{display:flex;flex-direction:column;gap:8px}.mc .opt{flex:none;text-align:left;line-height:1.35}
 .prog{color:var(--mute);font-size:14px;margin:14px 0 0}
 .ans{font-size:20px;margin:0 0 8px}.good{color:var(--ok)}.miss{color:var(--bad)}
 mark{background:var(--hl);color:#17302e;padding:0 4px;border-radius:4px}
@@ -35,8 +35,8 @@ ul{padding-left:20px}
 <div id="v"></div>
 </main>
 <script>
-let D;
-const CATS={mixed:"Mixed",movies:"Movies",books:"Books",songs:"Songs",synmovies:"Synonym movies",synbooks:"Synonym books",synsongs:"Synonym songs",anim:"Animation",synanim:"Animation synonyms",words:"Words"};
+let D,SIM={};
+const CATS={mixed:"Mixed",movies:"Movies",books:"Books",songs:"Songs",synmovies:"Synonym movies",synbooks:"Synonym books",synsongs:"Synonym songs",anim:"Animation",synanim:"Animation synonyms",words:"Words",mean:"Meanings"};
 const GAP=[0,0,1,3,7,21];
 const $=s=>document.querySelector(s);
 let S={};try{S=JSON.parse(localStorage.getItem("quizv1")||"{}")}catch(e){}
@@ -45,7 +45,8 @@ const norm=s=>s.toLowerCase().replace(/^(the|a|an)\s+/,"").replace(/[^a-z0-9]/g,
 function lev(a,b){const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return m[b.length]}
 function match(a,t){a=norm(a);t=norm(t);if(!a)return false;return lev(a,t)<=(t.length>9?2:t.length>4?1:0)}
 function items(c){
- if(c==="mixed")return["movies","books","songs","synmovies","synbooks","synsongs","anim","synanim","words"].flatMap(items);
+ if(c==="mixed")return["movies","books","songs","synmovies","synbooks","synsongs","anim","synanim","words","mean"].flatMap(items);
+ if(c==="mean")return D.words.map(x=>({id:"mean:"+x[0],cat:c,word:x[0],ans:x[1],ex:x[2]}));
  if(c==="words")return D.words.map(x=>({id:"words:"+x[0],cat:c,ans:x[0],def:x[1],ex:x[2]}));
  if(c.startsWith("syn"))return D[c].map(x=>({id:"syn:"+x[1],cat:c,ans:x[1],clue:x[0]}));
  return D[c].map(x=>({id:c+":"+x[0],cat:c,ans:x[0],info:x[1],clue:x[0].replace(/[aeiou]/gi,"").replace(/[^a-z0-9]/gi,"").toUpperCase()}));
@@ -70,6 +71,13 @@ function home(){
 function next(){
  if(R.n>=5)return done();
  const it=pick();R.cur=it;R.h=false;R.hc=0;R.used.add(it.id);R.n++;
+ if(it.cat==="mean"){
+  const sh=a=>a.sort(()=>Math.random()-.5),sm=SIM[it.word]||new Set();
+  const bad=sh(D.words.filter(x=>x[0]!==it.word&&!sm.has(x[0]))).slice(0,3).map(x=>x[1]);
+  $("#v").innerHTML='<div class="card"><p class="lab">What does it mean?</p><p class="clue" style="letter-spacing:0">'+it.word+'</p><div class="mc">'+sh(bad.concat(it.ans)).map(o=>'<button class="g opt">'+o+'</button>').join("")+'</div><p class="prog">Challenge '+R.n+' of 5</p></div>';
+  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>settle(b.textContent===it.ans));
+  return;
+ }
  const lab={movies:"Movie title, vowels removed, no spaces",books:"Book title, vowels removed, no spaces",songs:"Song title, vowels removed, no spaces",synmovies:"Movie title in synonyms",synbooks:"Book title in synonyms",synsongs:"Song title in synonyms",anim:"Animated or children’s film, vowels removed, no spaces",synanim:"Animated or children’s film title in synonyms",words:"Word starting with “"+it.ans[0].toUpperCase()+"”"}[it.cat];
  const body=it.cat==="words"?'<p class="def">'+it.def+'</p>':'<p class="'+(it.cat.startsWith("syn")?"syn":"clue")+'">'+it.clue+'</p>';
  $("#v").innerHTML='<div class="card"><p class="lab">'+lab+'</p>'+body+'<input id="a" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer"><div class="row"><button id="chk">Check</button><button class="g" id="hint">Hint</button><button class="g" id="pass">Pass</button></div><div id="msg"></div><p class="prog">Challenge '+R.n+' of 5</p></div>';
@@ -95,10 +103,10 @@ function check(){
 }
 function settle(good){
  const it=R.cur,s=S[it.id]||{box:1,due:0};s.seen=1;
- if(good){if(!R.h)s.box=Math.min(5,s.box+1);R.ok++}else{s.box=1;R.miss.push(it.ans)}
+ if(good){if(!R.h)s.box=Math.min(5,s.box+1);R.ok++}else{s.box=1;R.miss.push(it.word||it.ans)}
  s.due=Date.now()+GAP[s.box]*864e5;S[it.id]=s;save();
- const extra=it.cat==="words"?'<p>'+it.ex+'</p>':it.info?'<p class="lab">'+it.info+'</p>':'';
- $("#v").innerHTML='<div class="card"><p class="ans '+(good?"good":"miss")+'">'+(good?"Correct: ":"Answer: ")+'<b>'+it.ans+'</b></p>'+extra+'<div class="row"><button id="nx">'+(R.n>=5?"See results":"Next")+'</button></div><p class="prog">Challenge '+R.n+' of 5</p></div>';
+ const extra=(it.cat==="words"||it.cat==="mean")?'<p>'+it.ex+'</p>':it.info?'<p class="lab">'+it.info+'</p>':'';
+ $("#v").innerHTML='<div class="card"><p class="ans '+(good?"good":"miss")+'">'+(good?"Correct: ":"Answer: ")+'<b>'+(it.word?it.word+" — ":"")+it.ans+'</b></p>'+extra+'<div class="row"><button id="nx">'+(R.n>=5?"See results":"Next")+'</button></div><p class="prog">Challenge '+R.n+' of 5</p></div>';
  $("#nx").onclick=next;
 }
 function done(){
@@ -106,6 +114,6 @@ function done(){
  $("#v").innerHTML='<div class="card"><p class="ans">You got '+R.ok+' of 5.</p>'+(R.miss.length?'<p>These will come back soon:</p><ul>'+R.miss.map(m=>'<li><mark>'+m+'</mark></li>').join("")+'</ul>':'<p>No misses this round.</p>')+'<div class="row"><button id="again">Another round</button><button class="g" id="hm">Categories</button></div></div>';
  $("#again").onclick=()=>{R={cat:R.cat,n:0,ok:0,used:new Set(),miss:[]};next()};$("#hm").onclick=home;
 }
-fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;(d.weak||[]).forEach(w=>{if(!S["words:"+w])S["words:"+w]={box:1,due:0}});home()}).catch(()=>{$("#v").textContent="Could not load data.json. Open this page from a web address, not from a local file."});
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;(d.weak||[]).forEach(w=>["words:","mean:"].forEach(p=>{if(!S[p+w])S[p+w]={box:1,due:0}}));(d.similar||[]).forEach(g=>g.forEach(w=>{SIM[w]=SIM[w]||new Set();g.forEach(v=>{if(v!==w)SIM[w].add(v)})}));home()}).catch(()=>{$("#v").textContent="Could not load data.json. Open this page from a web address, not from a local file."});
 if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script></body></html>
