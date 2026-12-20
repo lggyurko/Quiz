@@ -36,7 +36,7 @@ ul{padding-left:20px}
 </main>
 <script>
 let D,SIM={};
-const CATS={mixed:"Mixed",movies:"Movies",books:"Books",songs:"Songs",synmovies:"Synonym movies",synbooks:"Synonym books",synsongs:"Synonym songs",anim:"Animation",synanim:"Animation synonyms",words:"Words",mean:"Meanings"};
+const CATS={movies:"Movies",synmovies:"Synonym movies",books:"Books",synbooks:"Synonym books",songs:"Songs",synsongs:"Synonym songs",anim:"Animation",synanim:"Synonym animation",words:"Words",mean:"Meanings",mixed:"Mixed"};
 const GAP=[0,0,1,3,7,21];
 const $=s=>document.querySelector(s);
 let S={};try{S=JSON.parse(localStorage.getItem("quizv1")||"{}")}catch(e){}
@@ -65,7 +65,7 @@ function stats(){
 let R=null;
 function home(){
  R=null;stats();
- $("#v").innerHTML='<p class="lab">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'">'+CATS[k]+'</button>').join("")+'</div>';
+ $("#v").innerHTML='<p class="lab">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'"'+(k==="mixed"?' style="flex-basis:100%"':'')+'>'+CATS[k]+'</button>').join("")+'</div>';
  document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{R={cat:b.dataset.c,n:0,ok:0,used:new Set(),miss:[]};next()});
 }
 function next(){
