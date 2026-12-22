@@ -29,6 +29,7 @@ input{width:100%;font:inherit;padding:13px;border-radius:10px;border:1px solid v
 .ans{font-size:20px;margin:0 0 8px}.good{color:var(--ok)}.miss{color:var(--bad)}
 mark{background:var(--hl);color:#17302e;padding:0 4px;border-radius:4px}
 ul{padding-left:20px}
+.wi{padding:12px 0;border-bottom:1px solid var(--line)}.wi b{display:block;font:700 19px/1.3 Georgia,serif}.wi small{display:block;color:var(--mute);margin-top:4px;font-size:14px}
 </style></head><body><main>
 <h1>Title and Word Quiz</h1>
 <p class="sub" id="stats"></p>
@@ -65,8 +66,18 @@ function stats(){
 let R=null;
 function home(){
  R=null;stats();
- $("#v").innerHTML='<p class="lab">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'"'+(k==="mixed"?' style="flex-basis:100%"':'')+'>'+CATS[k]+'</button>').join("")+'</div>';
- document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{R={cat:b.dataset.c,n:0,ok:0,used:new Set(),miss:[]};next()});
+ $("#v").innerHTML='<p class="lab">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'"'+(k==="mixed"?' style="flex-basis:100%"':'')+'>'+CATS[k]+'</button>').join("")+'<button class="g" id="rev" style="flex-basis:100%">Word list and revision</button></div>';
+ $("#rev").onclick=()=>review();document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{R={cat:b.dataset.c,n:0,ok:0,used:new Set(),miss:[]};next()});
+}
+function review(f){
+ R=null;f=f||"all";
+ const weak=w=>["words:","mean:"].some(p=>S[p+w]&&S[p+w].box<=1);
+ const all=D.words.slice().sort((a,b)=>a[0].localeCompare(b[0])),wk=all.filter(x=>weak(x[0]));
+ $("#v").innerHTML='<div class="row"><button class="g" id="rb">Back</button><button class="'+(f==="all"?"":"g")+'" id="ra">All ('+all.length+')</button><button class="'+(f==="weak"?"":"g")+'" id="rw">To revise ('+wk.length+')</button></div><input id="rq" placeholder="Search words or meanings" autocomplete="off" style="margin-top:12px"><div id="wl"></div>';
+ const draw=()=>{const q=$("#rq").value.toLowerCase().trim(),L=(f==="weak"?wk:all).filter(x=>!q||x[0].includes(q)||x[1].toLowerCase().includes(q));
+  $("#wl").innerHTML=L.length?L.map(x=>'<div class="wi"><b>'+x[0]+'</b>'+x[1]+'<small>'+x[2]+'</small></div>').join(""):'<p class="prog">Nothing here yet.</p>'};
+ $("#rq").oninput=draw;draw();
+ $("#rb").onclick=home;$("#ra").onclick=()=>review("all");$("#rw").onclick=()=>review("weak");
 }
 function next(){
  if(R.n>=5)return done();
