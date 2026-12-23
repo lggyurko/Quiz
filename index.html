@@ -30,6 +30,7 @@ input{width:100%;font:inherit;padding:13px;border-radius:10px;border:1px solid v
 mark{background:var(--hl);color:#17302e;padding:0 4px;border-radius:4px}
 ul{padding-left:20px}
 .wi{padding:12px 0;border-bottom:1px solid var(--line)}.wi b{display:block;font:700 19px/1.3 Georgia,serif}.wi small{display:block;color:var(--mute);margin-top:4px;font-size:14px}
+.aw{margin-top:8px}.cv{width:100%;text-align:left}.tg{float:right;display:flex;align-items:center;gap:6px;color:var(--mute);font-size:14px;margin-left:10px}.tg input{width:22px;height:22px;padding:0;accent-color:var(--acc)}.row button{padding:12px 8px}
 </style></head><body><main>
 <h1>Title and Word Quiz</h1>
 <p class="sub" id="stats"></p>
@@ -69,15 +70,44 @@ function home(){
  $("#v").innerHTML='<p class="lab">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'"'+(k==="mixed"?' style="flex-basis:100%"':'')+'>'+CATS[k]+'</button>').join("")+'<button class="g" id="rev" style="flex-basis:100%">Word list and revision</button></div>';
  $("#rev").onclick=()=>review();document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{R={cat:b.dataset.c,n:0,ok:0,used:new Set(),miss:[]};next()});
 }
-function review(f){
- R=null;f=f||"all";
- const weak=w=>["words:","mean:"].some(p=>S[p+w]&&S[p+w].box<=1);
- const all=D.words.slice().sort((a,b)=>a[0].localeCompare(b[0])),wk=all.filter(x=>weak(x[0]));
- $("#v").innerHTML='<div class="row"><button class="g" id="rb">Back</button><button class="'+(f==="all"?"":"g")+'" id="ra">All ('+all.length+')</button><button class="'+(f==="weak"?"":"g")+'" id="rw">To revise ('+wk.length+')</button></div><input id="rq" placeholder="Search words or meanings" autocomplete="off" style="margin-top:12px"><div id="wl"></div>';
- const draw=()=>{const q=$("#rq").value.toLowerCase().trim(),L=(f==="weak"?wk:all).filter(x=>!q||x[0].includes(q)||x[1].toLowerCase().includes(q));
-  $("#wl").innerHTML=L.length?L.map(x=>'<div class="wi"><b>'+x[0]+'</b>'+x[1]+'<small>'+x[2]+'</small></div>').join(""):'<p class="prog">Nothing here yet.</p>'};
- $("#rq").oninput=draw;draw();
- $("#rb").onclick=home;$("#ra").onclick=()=>review("all");$("#rw").onclick=()=>review("weak");
+let RV={m:"w2d",cover:false,tag:false,ord:null,q:""},T={};
+try{T=JSON.parse(localStorage.getItem("quiztags1")||"{}")}catch(e){}
+function review(){
+ R=null;
+ const by=Object.fromEntries(D.words.map(x=>[x[0],x])),az=()=>D.words.map(x=>x[0]).sort((a,b)=>a.localeCompare(b));
+ if(!RV.ord)RV.ord=az();
+ const tn=()=>D.words.filter(x=>T[x[0]]).length,B=(id,on,t)=>'<button class="'+(on?"":"g")+'" id="'+id+'">'+t+'</button>';
+ $("#v").innerHTML='<div class="row"><button class="g" id="rb">Back</button>'+B("m1",RV.m==="w2d","Word → meaning")+B("m2",RV.m==="d2w","Meaning → word")+'</div><div class="row"><button class="g" id="sh">Shuffle</button><button class="g" id="az">A–Z</button>'+B("cv",RV.cover,RV.cover?"Show answers":"Cover answers")+'</div><div class="row">'+B("tg",RV.tag,RV.tag?"Back to full list":'Review tagged (<span id="tc">'+tn()+'</span>)')+'</div><input id="rq" placeholder="Search words or meanings" autocomplete="off" style="margin-top:12px"><div id="wl"></div>';
+ const item=x=>{
+  const w=x[0],e=x[2],mask=e.replace(new RegExp("\\b"+w+"\\w*","gi"),"_____");
+  const chk='<label class="tg"><input type="checkbox" data-t="'+w+'"'+(T[w]?" checked":"")+'><span>Tag</span></label>';
+  const btn='<button class="g cv">Tap to uncover</button>';
+  if(RV.m==="w2d")return '<div class="wi" data-w="'+w+'">'+chk+'<b>'+w+'</b><div class="aw">'+(RV.cover?btn:'<div>'+x[1]+'</div><small>'+e+'</small>')+'</div></div>';
+  return '<div class="wi" data-w="'+w+'">'+chk+'<div>'+x[1]+'</div><small class="ex">'+(RV.cover?mask:e)+'</small><div class="aw">'+(RV.cover?btn:'<b>'+w+'</b>')+'</div></div>';
+ };
+ const draw=()=>{
+  const q=$("#rq").value.toLowerCase().trim();RV.q=q;
+  const L=RV.ord.map(w=>by[w]).filter(x=>x&&(!RV.tag||T[x[0]])&&(!q||x[0].includes(q)||x[1].toLowerCase().includes(q)));
+  $("#wl").innerHTML=L.length?L.map(item).join(""):'<p class="prog">'+(RV.tag?"No tagged words yet. Tick Tag on words in the full list.":"Nothing here.")+'</p>';
+  document.querySelectorAll(".cv").forEach(b=>b.onclick=()=>{
+   const it=b.closest(".wi"),w=it.dataset.w,x=by[w],aw=b.parentNode;
+   if(RV.m==="w2d"){aw.innerHTML='<div>'+x[1]+'</div><small>'+x[2]+'</small>';return}
+   if(!b.dataset.s){b.dataset.s="1";b.textContent=w[0].toUpperCase()+" …  tap again";return}
+   aw.innerHTML='<b>'+w+'</b>';it.querySelector(".ex").textContent=x[2];
+  });
+  document.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{
+   if(c.checked)T[c.dataset.t]=1;else delete T[c.dataset.t];
+   try{localStorage.setItem("quiztags1",JSON.stringify(T))}catch(e){}
+   const t=$("#tc");if(t)t.textContent=tn();
+  });
+ };
+ $("#rq").value=RV.q;$("#rq").oninput=draw;draw();
+ $("#rb").onclick=home;
+ $("#m1").onclick=()=>{RV.m="w2d";review()};$("#m2").onclick=()=>{RV.m="d2w";review()};
+ $("#sh").onclick=()=>{RV.ord=az().sort(()=>Math.random()-.5);draw()};
+ $("#az").onclick=()=>{RV.ord=az();draw()};
+ $("#cv").onclick=()=>{RV.cover=!RV.cover;review()};
+ $("#tg").onclick=()=>{RV.tag=!RV.tag;review()};
 }
 function next(){
  if(R.n>=5)return done();
