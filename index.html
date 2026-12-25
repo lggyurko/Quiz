@@ -31,13 +31,18 @@ mark{background:var(--hl);color:#17302e;padding:0 4px;border-radius:4px}
 ul{padding-left:20px}
 .wi{padding:12px 0;border-bottom:1px solid var(--line)}.wi b{display:block;font:700 19px/1.3 Georgia,serif}.wi small{display:block;color:var(--mute);margin-top:4px;font-size:14px}
 .aw{margin-top:8px}.cv{width:100%;text-align:left}.tg{float:right;display:flex;align-items:center;gap:6px;color:var(--mute);font-size:14px;margin-left:10px}.tg input{width:22px;height:22px;padding:0;accent-color:var(--acc)}.row button{padding:12px 8px}
+select{width:100%;font:inherit;padding:13px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:12px}
 </style></head><body><main>
 <h1>Title and Word Quiz</h1>
 <p class="sub" id="stats"></p>
 <div id="v"></div>
 </main>
 <script>
-let D,SIM={};
+let D,SIM={},SET=0;
+try{SET=+localStorage.getItem("quizset1")||0}catch(e){}
+const wl=full=>full||!SET?D.words:D.words.slice((SET-1)*50,SET*50);
+function setSel(){const n=D.words.length,k=Math.ceil(n/50);let o='<option value="0"'+(SET?"":" selected")+'>Full set ('+n+' words)</option>';for(let i=1;i<=k;i++)o+='<option value="'+i+'"'+(SET===i?" selected":"")+'>Words '+((i-1)*50+1)+'–'+Math.min(i*50,n)+'</option>';return '<select id="ws">'+o+'</select>'}
+function bindSet(f){const s=$("#ws");if(s)s.onchange=()=>{SET=+s.value;try{localStorage.setItem("quizset1",SET)}catch(e){}f()}}
 const CATS={movies:"Movies",synmovies:"Synonym movies",books:"Books",synbooks:"Synonym books",songs:"Songs",synsongs:"Synonym songs",anim:"Animation",synanim:"Synonym animation",words:"Words",mean:"Meanings",mixed:"Mixed"};
 const GAP=[0,0,1,3,7,21];
 const $=s=>document.querySelector(s);
@@ -46,10 +51,10 @@ const save=()=>{try{localStorage.setItem("quizv1",JSON.stringify(S))}catch(e){}}
 const norm=s=>s.toLowerCase().replace(/^(the|a|an)\s+/,"").replace(/[^a-z0-9]/g,"");
 function lev(a,b){const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return m[b.length]}
 function match(a,t){a=norm(a);t=norm(t);if(!a)return false;return lev(a,t)<=(t.length>9?2:t.length>4?1:0)}
-function items(c){
- if(c==="mixed")return["movies","books","songs","synmovies","synbooks","synsongs","anim","synanim","words","mean"].flatMap(items);
- if(c==="mean")return D.words.map(x=>({id:"mean:"+x[0],cat:c,word:x[0],ans:x[1],ex:x[2]}));
- if(c==="words")return D.words.map(x=>({id:"words:"+x[0],cat:c,ans:x[0],def:x[1],ex:x[2]}));
+function items(c,full){
+ if(c==="mixed")return["movies","books","songs","synmovies","synbooks","synsongs","anim","synanim","words","mean"].flatMap(x=>items(x,full));
+ if(c==="mean")return wl(full).map(x=>({id:"mean:"+x[0],cat:c,word:x[0],ans:x[1],ex:x[2]}));
+ if(c==="words")return wl(full).map(x=>({id:"words:"+x[0],cat:c,ans:x[0],def:x[1],ex:x[2]}));
  if(c.startsWith("syn"))return D[c].map(x=>({id:"syn:"+x[1],cat:c,ans:x[1],clue:x[0]}));
  return D[c].map(x=>({id:c+":"+x[0],cat:c,ans:x[0],info:x[1],clue:x[0].replace(/[aeiou]/gi,"").replace(/[^a-z0-9]/gi,"").toUpperCase()}));
 }
@@ -61,14 +66,14 @@ function pick(){
  for(const i of all){r-=w(i);if(r<=0)return i}return all[0];
 }
 function stats(){
- const all=items("mixed"),seen=all.filter(i=>S[i.id]&&S[i.id].seen).length,m=all.filter(i=>S[i.id]&&S[i.id].box>=4).length;
+ const all=items("mixed",true),seen=all.filter(i=>S[i.id]&&S[i.id].seen).length,m=all.filter(i=>S[i.id]&&S[i.id].box>=4).length;
  $("#stats").textContent=seen+" of "+all.length+" items seen, "+m+" mastered";
 }
 let R=null;
 function home(){
  R=null;stats();
- $("#v").innerHTML='<p class="lab">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'"'+(k==="mixed"?' style="flex-basis:100%"':'')+'>'+CATS[k]+'</button>').join("")+'<button class="g" id="rev" style="flex-basis:100%">Word list and revision</button></div>';
- $("#rev").onclick=()=>review();document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{R={cat:b.dataset.c,n:0,ok:0,used:new Set(),miss:[]};next()});
+ $("#v").innerHTML='<p class="lab">Word set (for Words, Meanings, Mixed and the word list)</p>'+setSel()+'<p class="lab" style="margin-top:16px">Choose a category. Each round has 5 challenges.</p><div class="chips">'+Object.keys(CATS).map(k=>'<button data-c="'+k+'"'+(k==="mixed"?' style="flex-basis:100%"':'')+'>'+CATS[k]+'</button>').join("")+'<button class="g" id="rev" style="flex-basis:100%">Word list and revision</button></div>';
+ bindSet(home);$("#rev").onclick=()=>review();document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{R={cat:b.dataset.c,n:0,ok:0,used:new Set(),miss:[]};next()});
 }
 let RV={m:"w2d",cover:false,tag:false,ord:null,q:""},T={};
 try{T=JSON.parse(localStorage.getItem("quiztags1")||"{}")}catch(e){}
@@ -77,8 +82,8 @@ function review(){
  const by=Object.fromEntries(D.words.map(x=>[x[0],x])),az=()=>D.words.map(x=>x[0]).sort((a,b)=>a.localeCompare(b));
  if(!RV.ord)RV.ord=az();
  const tn=()=>D.words.filter(x=>T[x[0]]).length,B=(id,on,t)=>'<button class="'+(on?"":"g")+'" id="'+id+'">'+t+'</button>';
- $("#v").innerHTML='<div class="row"><button class="g" id="rb">Back</button>'+B("m1",RV.m==="w2d","Word → meaning")+B("m2",RV.m==="d2w","Meaning → word")+'</div><div class="row"><button class="g" id="sh">Shuffle</button><button class="g" id="az">A–Z</button>'+B("cv",RV.cover,RV.cover?"Show answers":"Cover answers")+'</div><div class="row">'+B("tg",RV.tag,RV.tag?"Back to full list":'Review tagged (<span id="tc">'+tn()+'</span>)')+'</div><input id="rq" placeholder="Search words or meanings" autocomplete="off" style="margin-top:12px"><div id="wl"></div>';
- const item=x=>{
+ $("#v").innerHTML='<div class="row"><button class="g" id="rb">Back</button>'+B("m1",RV.m==="w2d","Word → meaning")+B("m2",RV.m==="d2w","Meaning → word")+'</div><div class="row"><button class="g" id="sh">Shuffle</button><button class="g" id="az">A–Z</button>'+B("cv",RV.cover,RV.cover?"Show answers":"Cover answers")+'</div><div class="row">'+B("tg",RV.tag,RV.tag?"Back to full list":'Review tagged (<span id="tc">'+tn()+'</span>)')+'</div>'+setSel()+'<input id="rq" placeholder="Search words or meanings" autocomplete="off" style="margin-top:12px"><div id="wl"></div>';
+ bindSet(review);const ins=new Set(wl().map(x=>x[0]));const item=x=>{
   const w=x[0],e=x[2],mask=e.replace(new RegExp("\\b"+w+"\\w*","gi"),"_____");
   const chk='<label class="tg"><input type="checkbox" data-t="'+w+'"'+(T[w]?" checked":"")+'><span>Tag</span></label>';
   const btn='<button class="g cv">Tap to uncover</button>';
@@ -87,7 +92,7 @@ function review(){
  };
  const draw=()=>{
   const q=$("#rq").value.toLowerCase().trim();RV.q=q;
-  const L=RV.ord.map(w=>by[w]).filter(x=>x&&(!RV.tag||T[x[0]])&&(!q||x[0].includes(q)||x[1].toLowerCase().includes(q)));
+  const L=RV.ord.map(w=>by[w]).filter(x=>x&&ins.has(x[0])&&(!RV.tag||T[x[0]])&&(!q||x[0].includes(q)||x[1].toLowerCase().includes(q)));
   $("#wl").innerHTML=L.length?L.map(item).join(""):'<p class="prog">'+(RV.tag?"No tagged words yet. Tick Tag on words in the full list.":"Nothing here.")+'</p>';
   document.querySelectorAll(".cv").forEach(b=>b.onclick=()=>{
    const it=b.closest(".wi"),w=it.dataset.w,x=by[w],aw=b.parentNode;
@@ -155,6 +160,6 @@ function done(){
  $("#v").innerHTML='<div class="card"><p class="ans">You got '+R.ok+' of 5.</p>'+(R.miss.length?'<p>These will come back soon:</p><ul>'+R.miss.map(m=>'<li><mark>'+m+'</mark></li>').join("")+'</ul>':'<p>No misses this round.</p>')+'<div class="row"><button id="again">Another round</button><button class="g" id="hm">Categories</button></div></div>';
  $("#again").onclick=()=>{R={cat:R.cat,n:0,ok:0,used:new Set(),miss:[]};next()};$("#hm").onclick=home;
 }
-fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;(d.weak||[]).forEach(w=>["words:","mean:"].forEach(p=>{if(!S[p+w])S[p+w]={box:1,due:0}}));(d.similar||[]).forEach(g=>g.forEach(w=>{SIM[w]=SIM[w]||new Set();g.forEach(v=>{if(v!==w)SIM[w].add(v)})}));home()}).catch(()=>{$("#v").textContent="Could not load data.json. Open this page from a web address, not from a local file."});
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;if(SET>Math.ceil(d.words.length/50))SET=0;(d.weak||[]).forEach(w=>["words:","mean:"].forEach(p=>{if(!S[p+w])S[p+w]={box:1,due:0}}));(d.similar||[]).forEach(g=>g.forEach(w=>{SIM[w]=SIM[w]||new Set();g.forEach(v=>{if(v!==w)SIM[w].add(v)})}));home()}).catch(()=>{$("#v").textContent="Could not load data.json. Open this page from a web address, not from a local file."});
 if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script></body></html>
